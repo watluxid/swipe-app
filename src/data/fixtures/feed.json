@@ -2657,6 +2657,49 @@
     "pinned": false
   },
   {
+    "id": "pmid-43101776",
+    "title": "Development and Temporal Validation of a Risk Prediction Model for Postoperative Acute Kidney Injury in Older Patients Undergoing Major Abdominal Surgery: A Prospective Multicenter Observational Study",
+    "subtitle": "Clinical interventions in aging · 2026",
+    "summary": "A four-variable intraoperative risk-stratification model was developed for older patients undergoing major abdominal surgery, demonstrating moderate discrimination and calibration. The dexmedetomidine association is hypothesis-generating and requires randomized confirmation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101776/",
+    "tags": [
+      "acute-kidney-injury",
+      "postoperative-complications",
+      "abdomen",
+      "dexmedetomidine"
+    ],
+    "date": "2026-11-22T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43102295",
+    "title": "Correlation Between Serum Adiponectin Levels and Mortality in Maintenance Hemodialysis Patients: A Multicenter Cohort Study",
+    "subtitle": "Journal of visualized experiments : JoVE · 2026",
+    "summary": "In multivariable logistic regression analysis including 602 complete cases, adiponectin remained independently associated with death after adjustment for age, sex, diabetes mellitus, hypertension, coronary artery disease, high-capacity load, dialysis vintage, Kt/V, hemoglobin, albumin, and LVEF (adjusted OR = 1.686…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43102295/",
+    "tags": [
+      "renal-dialysis",
+      "adiponectin"
+    ],
+    "date": "2026-11-20T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43102259",
+    "title": "Inflammatory Markers and Vascular Calcification in Maintenance Hemodialysis Patients With and Without Cardiovascular Disease: A Matched Cohort Study",
+    "subtitle": "Journal of visualized experiments : JoVE · 2026",
+    "summary": "Vascular calcification was more frequent in the CKD+CVD group (96.36% vs. 67.27%), with higher calcification scores (4.74 ± 1.10 vs. 2.62 ± 2.00; both p < 0.001). Within the CKD+CVD group, CRP and leptin correlated positively with calcification scores (r = 0.612 and 0.578, respectively; both p < 0.001) and serum…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43102259/",
+    "tags": [
+      "renal-dialysis",
+      "vascular-calcification",
+      "cardiovascular-diseases",
+      "inflammation"
+    ],
+    "date": "2026-11-20T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43094594",
     "title": "Extracellular Vesicles in Renal Fibrosis: Mechanisms, Biomarkers, and Nanotherapeutics in Chronic Kidney Disease",
     "subtitle": "International journal of nanomedicine · 2026",
@@ -3198,6 +3241,32 @@
     "pinned": false
   },
   {
+    "id": "pmid-43104957",
+    "title": "Incidence of cause-specific mortality after kidney transplantation: a multicenter French cohort study",
+    "subtitle": "Transplant international : official journal of the European Society for Organ Transplantation · 2026",
+    "summary": "We analyzed causes of death with graft function or occurring until 6 months after graft failure, classified as infection-related, cancer-related, cardiovascular disease-related, other causes, or unknown causes. Baseline factors associated with mortality varied across causes of death.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104957/",
+    "tags": [
+      "kidney-transplantation"
+    ],
+    "date": "2026-11-13T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43104885",
+    "title": "Serum glutathione and 4-hydroxynonenal profiles in relation to diabetic kidney disease severity and progression: a multicenter cross-sectional study and a longitudinal cohort",
+    "subtitle": "Frontiers in endocrinology · 2026",
+    "summary": "Lower GSH and higher 4-HNE were associated with progression in early-stage DKD. GSH varied nonmonotonically across severity categories, with the lowest GSH and highest 4-HNE in advanced-stage disease.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104885/",
+    "tags": [
+      "glutathione",
+      "aldehydes",
+      "diabetic-nephropathies"
+    ],
+    "date": "2026-11-13T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43091620",
     "title": "Association of Sarcopenia Risk with Depressive and Anxiety Symptoms in Patients on Maintenance Hemodialysis: A Cross-Sectional Study",
     "subtitle": "Medicina (Kaunas, Lithuania) · 2026",
@@ -3369,6 +3438,21 @@
       "anesthesia"
     ],
     "date": "2026-11-13T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43101121",
+    "title": "Medicinal plants in diabetic nephropathy: bioactive compounds, mechanisms, and therapeutic potential",
+    "subtitle": "Frontiers in immunology · 2026",
+    "summary": "Notable phytoconstituents, including quercetin, rutin, curcumin, berberine, mangiferin, gallic acid, and thymoquinone, have demonstrated promising potential in enhancing renal biomarkers, reducing oxidative stress, suppressing inflammatory mediators, and preserving renal tissue structure. Altogether, medicinal plants…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101121/",
+    "tags": [
+      "diabetic-nephropathies",
+      "plants-medicinal",
+      "phytochemicals",
+      "plant-extracts"
+    ],
+    "date": "2026-11-12T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4254,90 +4338,6 @@
       "protective-agents"
     ],
     "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42986869",
-    "title": "An explainable machine learning framework for cross-dataset chronic kidney disease risk prediction using hybrid data balancing",
-    "subtitle": "PloS one · 2026",
-    "summary": "The proposed hybrid explainable machine learning (HXAI-ML) framework used two public CKD datasets: the UCI CKD Risk Factor Prediction dataset as the source dataset and the Kaggle CKD dataset as the target dataset. The findings demonstrate the methodological feasibility of cross-dataset target-domain adaptation and…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42986869/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "machine-learning"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42986496",
-    "title": "From glucose metabolism to pyroptosis: the regulatory role of the CD2AP/Nephrin axis in podocyte injury in diabetic nephropathy",
-    "subtitle": "Immunologic research · 2026",
-    "summary": "Mechanistically, nephrin knockdown abrogated CD2AP's protective effects on glycolysis regulation and pyroptosis inhibition, confirming nephrin dependence. In DN mice, CD2AP overexpression alleviated hyperglycemia, proteinuria, renal dysfunction (elevated Scr, BUN, reduced Ccr), glomerular hypertrophy and fibrosis, and…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42986496/",
-    "tags": [
-      "podocytes",
-      "membrane-proteins",
-      "pyroptosis",
-      "diabetic-nephropathies"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42986486",
-    "title": "Vitamin D receptor activator-associated calcium-alkali syndrome-like phenotype without calcium supplementation: a case series of seven patients",
-    "subtitle": "CEN case reports · 2026",
-    "summary": "Although hypercalcemia and acute kidney injury (AKI) are recognized adverse effects, metabolic alkalosis in these patients has received limited attention as a feature of calcium-alkali syndrome (CAS).We retrospectively reviewed patients with VDRA-associated hypercalcemia at our institution between April 2016 and June…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42986486/",
-    "tags": [
-      "hypercalcemia",
-      "alkalosis",
-      "acute-kidney-injury",
-      "receptors-calcitriol"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42986372",
-    "title": "Recovery after more than one month of dialysis in legionella-associated acute kidney injury: a case evaluated with gallium-67 scintigraphy and renal biopsy",
-    "subtitle": "CEN case reports · 2026",
-    "summary": "Markedly elevated urinary beta2-microglobulin (118,539 μg/L at Day 28) and diffuse intense bilateral renal uptake on gallium-67 scintigraphy (grade 5, clearly exceeding liver and vertebral body uptake) on Day 31 supported ongoing renal inflammation in the setting of prolonged tubular injury. This case shows that renal…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42986372/",
-    "tags": [
-      "acute-kidney-injury",
-      "renal-dialysis",
-      "legionnaires-disease"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43054384",
-    "title": "Targeting pyroptosis: therapeutic potential in the immune-inflammatory imbalance of chronic kidney disease",
-    "subtitle": "Frontiers in immunology · 2026",
-    "summary": "Across CKD phenotypes, human studies support pathway activation and cell-type-specific associations, whereas most causal evidence for pyroptosis itself derives from experimental models; this distinction is essential because inflammasome activation or cytokine elevation alone does not establish gasdermin-mediated lytic…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43054384/",
-    "tags": [
-      "pyroptosis",
-      "renal-insufficiency-chronic"
-    ],
-    "date": "2026-11-04T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43054379",
-    "title": "Construction of a hemodialysis quality assessment and feedback mechanism based on nursing behavior data",
-    "subtitle": "Frontiers in public health · 2026",
-    "summary": "The proposed methodology integrates a Nursing Behavior-Informed Hemodialysis Quality Assessment Model (NB-HQAM) and an Adaptive Feedback Mechanism (AFM) to systematically evaluate nursing behavior patterns and generate structured feedback recommendations. The AFM provides a structured mechanism for translating model…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43054379/",
-    "tags": [
-      "renal-dialysis",
-      "quality-assurance-health-care",
-      "feedback"
-    ],
-    "date": "2026-11-04T00:00:00.000Z",
     "pinned": false
   }
 ]

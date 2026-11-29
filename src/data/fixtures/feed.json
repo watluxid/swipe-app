@@ -2472,6 +2472,36 @@
     "pinned": false
   },
   {
+    "id": "pmid-43106591",
+    "title": "Inclisiran treatment in a kidney transplant patient with atherosclerotic cardiovascular disease and high low-density lipoprotein cholesterol: a case report",
+    "subtitle": "Journal of medical case reports · 2026",
+    "summary": "This case report demonstrates the efficient and safe use of inclisiran in kidney transplant patient with ASCVD and high LDL-C leading to a sustainable LDL-C reduction without deterioration of kidney function.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106591/",
+    "tags": [
+      "kidney-transplantation",
+      "cholesterol-ldl",
+      "atherosclerosis",
+      "rna-small-interfering"
+    ],
+    "date": "2026-11-28T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43106389",
+    "title": "Metabolomics identifies fecal N1-methyl-2-pyridone-5-carboxamide (2PY) as a biomarker for feline chronic kidney disease",
+    "subtitle": "Metabolomics : Official journal of the Metabolomic Society · 2026",
+    "summary": "The study identified 2PY as a fecal marker and revealed marked alterations in fecal lipid metabolites in feline CKD. Findings​ should be interpreted cautiously due to small sample sizes at several sites and a lack of diet data.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106389/",
+    "tags": [
+      "feces",
+      "metabolomics",
+      "pyridones",
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-11-28T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43099113",
     "title": "BTB and CNC homology 1 deficiency mitigated ischemia/reperfusion-induced acute kidney injury in a glutaredoxin-2-dependent manner",
     "subtitle": "Journal of molecular medicine (Berlin, Germany) · 2026",
@@ -2654,6 +2684,20 @@
       "kidney"
     ],
     "date": "2026-11-25T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43105811",
+    "title": "Current Landscape of Stem Cells and Their Extracellular Vesicles in Chronic Kidney Disease: Mechanisms, Efficacy, and Translational Challenges",
+    "subtitle": "International journal of nanomedicine · 2026",
+    "summary": "Therefore, this review aims to evaluate the current literature on stem cell and stem cell-derived EV therapies for CKD, with emphasis on therapeutic mechanisms, experimental models, efficacy optimization, and translational challenges. These findings support stem cell- and EV-based interventions as promising…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105811/",
+    "tags": [
+      "extracellular-vesicles",
+      "renal-insufficiency-chronic",
+      "stem-cells"
+    ],
+    "date": "2026-11-23T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -3238,6 +3282,33 @@
       "kidney-transplantation"
     ],
     "date": "2026-11-14T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43105653",
+    "title": "Macrophage senescence in diabetic kidney disease: an identity gap and a testable, phase-dependent framework",
+    "subtitle": "Frontiers in immunology · 2026",
+    "summary": "Kidney macrophages accumulate early in diabetic kidney disease (DKD), drive tubulointerstitial inflammation, and share senescence-inducing stressors with parenchymal cells. It yields three falsifiable predictions: senolytic benefit will invert with phase; biomarker enrichment will amplify treatment responses; and the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105653/",
+    "tags": [
+      "macrophages",
+      "diabetic-nephropathies",
+      "cellular-senescence"
+    ],
+    "date": "2026-11-13T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43105092",
+    "title": "Chinese patent medicines for lupus nephritis in adults: a multiple-treatment meta-analysis",
+    "subtitle": "Frontiers in immunology · 2026",
+    "summary": "CPMs plus SDT for LN generally appeared superior to SDT alone. In purely indirect comparisons within a star-shaped network, YSYY plus SDT and HBHGP plus SDT ranked first for CRR and PRR, respectively; the PRR signal was not robust to adjustment for small-study effects and was sensitive to node modelling.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105092/",
+    "tags": [
+      "lupus-nephritis",
+      "drugs-chinese-herbal"
+    ],
+    "date": "2026-11-13T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4261,81 +4332,6 @@
       "metabolic-syndrome",
       "inflammation",
       "renal-insufficiency-chronic"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43060972",
-    "title": "Case Report: Clinical insights into IgG4-related nephropathy with overlapping syndrome: a review of two cases",
-    "subtitle": "Frontiers in immunology · 2026",
-    "summary": "Herein, we report two cases of IgG4-related tubulointerstitial nephritis (IgG4-TIN). Case 1 describes a 77-year-old diabetic male exhibiting concurrent features of proteinase 3 (PR3)-positive AAV (including pulmonary lesions, hematuria, and rapid renal function decline) and IgG4-TIN, further complicated by chronic…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43060972/",
-    "tags": [
-      "immunoglobulin-g",
-      "immunoglobulin-g4-related-disease",
-      "nephritis-interstitial",
-      "anti-neutrophil-cytoplasmic-antibody-associated-vasculitis"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43060479",
-    "title": "Machine learning prediction of 1-year thrombosis risk in membranous nephropathy: integration of renal pathology and early longitudinal trajectories",
-    "subtitle": "Frontiers in immunology · 2026",
-    "summary": "Integrating clinical, laboratory, renal pathological, and early longitudinal trajectory information enabled prediction of 1-year thrombotic events in MN. The kknn model may support early risk stratification and individualized antithrombotic strategy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43060479/",
-    "tags": [
-      "glomerulonephritis-membranous",
-      "thrombosis",
-      "machine-learning",
-      "kidney"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43041321",
-    "title": "Early Identification of Sepsis-induced Acute Kidney Injury Utilizing NGAL, Cystatin C, Urine Output, and Serum Creatinine in a Porcine ( Sus scrofa) Model of Septic Shock: A comparative Study of Fluid and Vasopressor Strategies",
-    "subtitle": "F1000Research · 2026",
-    "summary": "In this exploratory pilot study, NGAL and cystatin C displayed numerical temporal shifts during septic shock; however, these changes lacked statistical significance and cannot establish early SA-AKI detection. Given the unstandardized urine output criteria and non-significant creatinine kinetics, these findings…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43041321/",
-    "tags": [
-      "cystatin-c",
-      "lipocalin-2",
-      "shock-septic",
-      "acute-kidney-injury"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42986908",
-    "title": "Unveiling Molecular Basis of Terminalia chebula in Modulating the AGE-RAGE-PRKCB Axis in Diabetic Nephropathy: Integrative Network Pharmacology and Computational Study",
-    "subtitle": "PloS one · 2026",
-    "summary": "Docking and molecular dynamics simulations confirmed stable PRKCB binding (RMSD ≤ 3.0 Å; ΔG_bind ≈ -122 kcal/mol), supported by DFT analysis indicating high chemical softness and strong charge-transfer potential. This integrative computational analysis suggests that T. chebula may exert renoprotective effects through…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42986908/",
-    "tags": [
-      "diabetic-nephropathies",
-      "terminalia",
-      "protein-kinase-c-beta",
-      "receptor-for-advanced-glycation-end-products"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42986871",
-    "title": "Nephroprotective and Gastroprotective potential of Aerva javanica (L.) green synthesized nanoparticles, supported by Molecular Networking",
-    "subtitle": "PloS one · 2026",
-    "summary": "Furthermore, the treatment reduced oxidative stress markers (MDA) and increased antioxidant levels (GSH) in both the stomach and kidneys. These findings suggest that A. javanica offers promising gastroprotective and nephroprotective properties against NSAID-induced complications by reducing oxidative stress and…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42986871/",
-    "tags": [
-      "stomach-ulcer",
-      "plant-extracts",
-      "metal-nanoparticles",
-      "protective-agents"
     ],
     "date": "2026-11-05T00:00:00.000Z",
     "pinned": false

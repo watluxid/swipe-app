@@ -2502,6 +2502,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43108620",
+    "title": "Obesity Care Barriers in Kidney Transplant Candidates and Recipients: Perspectives from a Survey of Transplant Experts",
+    "subtitle": "Obesity facts · 2026",
+    "summary": "Kidney transplant professionals believe that obesity medicine physicians are best suited to lead obesity treatment for their patients, though access to this care appears to be a major barrier.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108620/",
+    "tags": [
+      "kidney-transplantation",
+      "obesity",
+      "attitude-of-health-personnel",
+      "health-services-accessibility"
+    ],
+    "date": "2026-11-27T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43099113",
     "title": "BTB and CNC homology 1 deficiency mitigated ischemia/reperfusion-induced acute kidney injury in a glutaredoxin-2-dependent manner",
     "subtitle": "Journal of molecular medicine (Berlin, Germany) · 2026",
@@ -4318,20 +4333,6 @@
       "acute-kidney-injury",
       "postoperative-complications",
       "hemodynamics"
-    ],
-    "date": "2026-11-05T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43061517",
-    "title": "Cumulative metabolic syndrome components, inflammation, and chronic kidney disease: associations, mediation pathways and joint effects",
-    "subtitle": "Frontiers in endocrinology · 2026",
-    "summary": "Cumulative MetS burden shows dose-response association with CKD, partially mediated by PIV and CRP. Concurrent elevation of metabolic burden and inflammation identifies substantially higher CKD risk, supporting combined assessment for stratification.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43061517/",
-    "tags": [
-      "metabolic-syndrome",
-      "inflammation",
-      "renal-insufficiency-chronic"
     ],
     "date": "2026-11-05T00:00:00.000Z",
     "pinned": false

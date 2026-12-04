@@ -266,6 +266,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43127958",
+    "title": "Ganoderic Acid A Mitigates Renal Fibrosis and Mitochondrial Oxidative Injury in Diabetic Kidney Disease Through TGF-β/Smad3 Signaling",
+    "subtitle": "Drug development research · 2026",
+    "summary": "GAA reduced TGF-β1 expression and Smad2/3 phosphorylation while increasing Smad7 abundance in both experimental models. Recombinant TGF-β1 partially counteracted the protective effects of GAA, whereas Smad3 knockdown attenuated several TGF-β1-associated adverse changes, supporting the involvement of TGF-β/Smad3…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127958/",
+    "tags": [
+      "smad3-protein",
+      "diabetic-nephropathies",
+      "heptanoic-acids",
+      "triterpenes"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43125662",
     "title": "Predictors of severe infections in patients with primary membranous nephropathy treated with rituximab",
     "subtitle": "Renal failure · 2026",
@@ -3021,6 +3036,32 @@
     "pinned": false
   },
   {
+    "id": "pmid-43128066",
+    "title": "[Hypercalcaemic crisis in a kidney transplant patient with pneumocystis pneumonia]",
+    "subtitle": "Ugeskrift for laeger · 2026",
+    "summary": "Pneumocystis pneumonia (PCP) is a dangerous opportunistic fungal infection affecting immunocompromised patients. In this case report, a PCP-related hypercalcaemic crisis is presented, illustrating why PCP should be considered in immunocompromised patients presenting with unexplained hypercalcaemia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128066/",
+    "tags": [
+      "pneumonia-pneumocystis",
+      "kidney-transplantation",
+      "hypercalcemia"
+    ],
+    "date": "2026-11-30T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43128063",
+    "title": "[New treatment options for chronic kidney disease]",
+    "subtitle": "Ugeskrift for laeger · 2026",
+    "summary": "Chronic kidney disease (CKD) affects 10% of Danish adults and is associated with high cardiovascular risk and premature mortality. New kidney-protective therapies substantially reduce the risk of kidney disease progression and cardiovascular events.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128063/",
+    "tags": [
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-11-30T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43112241",
     "title": "Characterization of a rapid adenine-induced mouse model of chronic kidney disease reveals broad renoprotective effects of Dapagliflozin",
     "subtitle": "PloS one · 2026",
@@ -3103,6 +3144,19 @@
       "c-reactive-protein"
     ],
     "date": "2026-11-30T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43129718",
+    "title": "Efficacy and safety of multitarget therapy for lupus nephritis: a systematic review and network meta-analysis",
+    "subtitle": "PeerJ · 2026",
+    "summary": "Based on the clinically operational or trial-aligned analysis, VCS+MMF+GC, ABA+MMF+GC, and OBT+MMF+GC emerged as the leading clinically interpretable regimens for maximizing CR rates, with moderate-certainty evidence supporting the comparison of VCS+MMF+GC versus MMF+GC. Safety rankings, including severe infection and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129718/",
+    "tags": [
+      "lupus-nephritis",
+      "immunosuppressive-agents"
+    ],
+    "date": "2026-11-29T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -3663,6 +3717,61 @@
     "pinned": false
   },
   {
+    "id": "pmid-43128822",
+    "title": "Clinical and laboratory predictors of lupus nephritis pathological class and induction treatment response: a retrospective cohort study with multivariable predictive modeling",
+    "subtitle": "Frontiers in immunology · 2026",
+    "summary": "Baseline eGFR, urinary red blood cell count, anti-dsDNA antibody, and anti-C1q antibody provide a non-invasive means to estimate the likelihood of proliferative LN and may help prioritize patients for timely renal biopsy; however, given the moderate discrimination of the present models, these markers are intended to…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128822/",
+    "tags": [
+      "lupus-nephritis"
+    ],
+    "date": "2026-11-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43128669",
+    "title": "Diabetic kidney disease and acute kidney injury: mortality trends, genetic evidence, and real-world laboratory corroboration",
+    "subtitle": "Frontiers in endocrinology · 2026",
+    "summary": "The mortality burden among patients with coexisting DKD and AKI has substantially increased over the past 25 years and is projected to continue rising. These multiple-cause-of-death data do not establish deaths attributable to the combination.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128669/",
+    "tags": [
+      "acute-kidney-injury",
+      "diabetic-nephropathies"
+    ],
+    "date": "2026-11-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43128498",
+    "title": "Long-term kidney outcomes after new-onset type 2 diabetes in adults with preserved kidney function and no albuminuria: a nationwide cohort study",
+    "subtitle": "Frontiers in endocrinology · 2026",
+    "summary": "Although the average annual eGFR decline in newly diagnosed type 2 diabetes was modestly greater than that in the general population, the absolute cumulative risk of the composite kidney outcome was meaningfully higher over long-term follow-up. Substantial heterogeneity in eGFR trajectories suggests that average…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128498/",
+    "tags": [
+      "diabetes-mellitus-type-2",
+      "albuminuria",
+      "diabetic-nephropathies",
+      "kidney"
+    ],
+    "date": "2026-11-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43128386",
+    "title": "Gut-derived indole-3-propionic acid attenuates high-glucose-induced tubular epithelial cell injury partly through the TNFSF9-JAK1/STAT5 Axis",
+    "subtitle": "Frontiers in endocrinology · 2026",
+    "summary": "TNFSF9 contributes to high-glucose-associated tubular epithelial injury and may participate in reciprocal regulation with JAK1/STAT5 signaling. The clinical metabolic findings and cell-based experiments suggest a potential relationship between gut-derived IPA and TNFSF9-associated tubular injury.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128386/",
+    "tags": [
+      "stat5-transcription-factor",
+      "epithelial-cells",
+      "glucose",
+      "janus-kinase-1"
+    ],
+    "date": "2026-11-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43092957",
     "title": "Reframing the Trimethylamine-Trimethylamine N-Oxide Axis in Chronic Kidney Disease: A Life-Course Perspective",
     "subtitle": "Nutrients · 2026",
@@ -4007,6 +4116,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43129150",
+    "title": "The Relationship Between Fatty Acid β-oxidation and Ferroptosis in Kidney Diseases: Mechanisms and Therapeutic Potential",
+    "subtitle": "International journal of medical sciences · 2026",
+    "summary": "Notably, dysregulation of FAO has been identified as an important driver contributing to diverse kidney diseases, including acute kidney injury (AKI), chronic kidney disease (CKD), and diabetic nephropathy (DN). Additionally, it also seeks to explore effective interventions by targeting FAO and ferroptosis to…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129150/",
+    "tags": [
+      "ferroptosis",
+      "fatty-acids",
+      "renal-insufficiency-chronic",
+      "acute-kidney-injury"
+    ],
+    "date": "2026-11-13T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43105653",
     "title": "Macrophage senescence in diabetic kidney disease: an identity gap and a testable, phase-dependent framework",
     "subtitle": "Frontiers in immunology · 2026",
@@ -4203,137 +4327,6 @@
       "machine-learning"
     ],
     "date": "2026-11-13T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43024264",
-    "title": "Transportable early renal recovery phenotypes and 30-day major adverse kidney events after sepsis-associated acute kidney injury: A MIMIC-IV discovery and eICU-CRD external-validation cohort study",
-    "subtitle": "Medicine · 2026",
-    "summary": "We aimed to derive clinically interpretable early recovery phenotypes, assess their transportability through fixed-centroid external assignment, and examine associations with 30-day major adverse kidney events (MAKE30). Early renal recovery trajectories identified four reproducible clinical phenotypes associated with…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43024264/",
-    "tags": [
-      "acute-kidney-injury",
-      "sepsis"
-    ],
-    "date": "2026-11-13T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43024176",
-    "title": "Anesthetic outcomes in robotic kidney transplantation: a retrospective cohort analysis",
-    "subtitle": "Journal of robotic surgery · 2026",
-    "summary": "Propensity matching resulted in 127 pairs with no significant difference in opioid consumption within 30 days of surgery, intraoperative milligram morphine equivalents, highest pain score in recovery within 72 hours, and length of stay. Robotic transplants resulted in similar postoperative opioid consumption and pain…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43024176/",
-    "tags": [
-      "kidney-transplantation",
-      "robotic-surgical-procedures",
-      "postoperative-pain",
-      "anesthesia"
-    ],
-    "date": "2026-11-13T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43121785",
-    "title": "Molecular warning-driven proactive intervention strategies for antibody-mediated rejection in kidney transplantation",
-    "subtitle": "Frontiers in immunology · 2026",
-    "summary": "This narrative review integrates the immunopathological mechanisms of antibody-mediated rejection (ABMR) with the limitations of current diagnostic approaches, and proposes a shift in the trigger for clinical decisions from \"organ dysfunction\" to \"molecular signal abnormality.\" We organize the review around a Decision…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121785/",
-    "tags": [
-      "kidney-transplantation",
-      "graft-rejection",
-      "isoantibodies"
-    ],
-    "date": "2026-11-12T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43101121",
-    "title": "Medicinal plants in diabetic nephropathy: bioactive compounds, mechanisms, and therapeutic potential",
-    "subtitle": "Frontiers in immunology · 2026",
-    "summary": "Notable phytoconstituents, including quercetin, rutin, curcumin, berberine, mangiferin, gallic acid, and thymoquinone, have demonstrated promising potential in enhancing renal biomarkers, reducing oxidative stress, suppressing inflammatory mediators, and preserving renal tissue structure. Altogether, medicinal plants…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43101121/",
-    "tags": [
-      "diabetic-nephropathies",
-      "plants-medicinal",
-      "phytochemicals",
-      "plant-extracts"
-    ],
-    "date": "2026-11-12T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43090039",
-    "title": "Potential Renoprotective Effects of Honokiol",
-    "subtitle": "Biomolecules · 2026",
-    "summary": "These models include diabetic nephropathy, CKD by adenine administration, unilateral ureteral obstruction (UUO)-induced renal fibrosis, renal ischemia-reperfusion, and sepsis-induced acute kidney injury, as well as cyclosporin A, cadmium, and cisplatin renal toxicity. These studies indicate that honokiol demonstrates…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43090039/",
-    "tags": [
-      "lignans",
-      "biphenyl-compounds",
-      "acute-kidney-injury",
-      "protective-agents"
-    ],
-    "date": "2026-11-12T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43041969",
-    "title": "A Randomised Controlled Trial of Tripterygium Wilfordii Polyglycoside in the Long-Term Treatment of Stage IV Diabetic Kidney Disease (DKD)",
-    "subtitle": "Drug design, development and therapy · 2026",
-    "summary": "TWP combined with ARB therapy resulted in a notable reduction in proteinuria and preserved renal function over 48 weeks in the treatment of DKD. The long-term renal benefits and safety profile require further confirmation through larger-scale, multicenter clinical studies.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43041969/",
-    "tags": [
-      "tripterygium",
-      "glycosides",
-      "diabetic-nephropathies"
-    ],
-    "date": "2026-11-12T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43036584",
-    "title": "Pain severity and quality of life among patients undergoing hemodialysis",
-    "subtitle": "PeerJ · 2026",
-    "summary": "Pain adversely affects multiple aspects of QOL in HD patients. Comprehensive interventions focusing on pain management and socioeconomic support are essential to improve QOL outcomes in this adult population.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43036584/",
-    "tags": [
-      "quality-of-life",
-      "renal-dialysis",
-      "pain",
-      "renal-insufficiency-chronic"
-    ],
-    "date": "2026-11-12T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43019376",
-    "title": "Resilience and its mediating role in the association between family functioning and symptom experience in kidney transplant recipients: A cross-sectional study",
-    "subtitle": "PloS one · 2026",
-    "summary": "The findings are consistent with resilience partially mediating the association between family functioning and symptom experience in kidney transplant recipients. Assessing both family support and psychological resilience may help identify high-risk patients and inform integrated interventions aimed at alleviating…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43019376/",
-    "tags": [
-      "kidney-transplantation",
-      "resilience-psychological",
-      "transplant-recipients",
-      "family-relations"
-    ],
-    "date": "2026-11-12T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43019320",
-    "title": "The true cost of dialysis modalities: A detailed analysis from a UK renal centre",
-    "subtitle": "PloS one · 2026",
-    "summary": "HHD and CAPD were among the lower-cost modalities or were associated with favourable benchmark margins within current English reimbursement structures. This micro-costing methodology provides a reproducible framework for evaluating dialysis costs and informing service planning for home-based dialysis pathways.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43019320/",
-    "tags": [
-      "renal-dialysis",
-      "hemodialysis-home",
-      "peritoneal-dialysis-continuous-ambulatory",
-      "health-care-costs"
-    ],
-    "date": "2026-11-12T00:00:00.000Z",
     "pinned": false
   }
 ]

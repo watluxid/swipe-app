@@ -163,6 +163,49 @@
     "pinned": false
   },
   {
+    "id": "pmid-43147855",
+    "title": "Early organ perfusion pressure and 7-day incident acute kidney injury in patients with cardiogenic shock: A 6-hour landmark competing-risk study",
+    "subtitle": "PloS one · 2026",
+    "summary": "Lower early OPP was associated with a higher risk of subsequent AKI in patients with cardiogenic shock. As a concise hemodynamic measure integrating arterial and venous pressure information, OPP may complement MAP in early AKI risk stratification, but these findings do not establish a treatment target.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147855/",
+    "tags": [
+      "acute-kidney-injury",
+      "shock-cardiogenic"
+    ],
+    "date": "2026-12-07T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147802",
+    "title": "The role of triglyceride-glucose index in acute kidney injury and acute pancreatitis severity: A retrospective cohort investigation",
+    "subtitle": "PloS one · 2026",
+    "summary": "A higher TyG index is independently associated with AKI and with severe acute pancreatitis in patients with acute pancreatitis. The discriminatory performance of the index on its own is, however, modest, and it does not exceed that of established severity scores.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147802/",
+    "tags": [
+      "pancreatitis",
+      "triglycerides",
+      "acute-kidney-injury",
+      "blood-glucose"
+    ],
+    "date": "2026-12-07T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147368",
+    "title": "Adipose-Derived Mesenchymal Stem Cell Infusion Alters Circulating MicroRNA Signatures in a Phase I Trial of Diabetic Kidney Disease",
+    "subtitle": "Stem cell reviews and reports · 2026",
+    "summary": "This first-in-human study of ADMSC-induced plasma miRNA changes in DKD provides exploratory, hypothesis-generating insights into stem cell-associated circulating signatures, including miRNAs linked to senescence and repair pathways, and identifies candidate miRNAs for evaluation in future, adequately controlled…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147368/",
+    "tags": [
+      "mesenchymal-stem-cells",
+      "diabetic-nephropathies",
+      "mesenchymal-stem-cell-transplantation",
+      "adipose-tissue"
+    ],
+    "date": "2026-12-07T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43140010",
     "title": "Extraglomerular post-streptococcal acute glomerulonephritis recognized through concurrent typical disease in a sibling",
     "subtitle": "CEN case reports · 2026",
@@ -293,6 +336,20 @@
     "pinned": false
   },
   {
+    "id": "pmid-43147845",
+    "title": "[Therapeutic approach to uremic pruritus in patients with chronic kidney disease. A review]",
+    "subtitle": "Revista medica del Instituto Mexicano del Seguro Social · 2026",
+    "summary": "This narrative review summarizes the current therapeutic evidence based on a structured search of PubMed, Scopus, and Google Scholar, including observational studies, randomized clinical trials, meta-analyses, systematic reviews, guidelines, and consensus statements published between January 2020 and December 2025.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147845/",
+    "tags": [
+      "pruritus",
+      "renal-insufficiency-chronic",
+      "uremia"
+    ],
+    "date": "2026-12-03T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43131400",
     "title": "Point-of-Care Ultrasound in Post-Kidney Transplant Patients: Venous Excess Ultrasound Score and Lung Ultrasound for Fluid Assessment",
     "subtitle": "Blood purification · 2026",
@@ -393,6 +450,108 @@
       "urinary-tract-infections"
     ],
     "date": "2026-12-03T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147955",
+    "title": "Associations between Carvedilol Use and Outcomes in Critically Ill Patients with Acute Kidney Injury: A Multicenter Retrospective Cohort Study",
+    "subtitle": "American journal of nephrology · 2026",
+    "summary": "In critically ill patients with AKI, carvedilol use was associated with improved short- and long-term survival, without an increased risk of hyperkalemia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147955/",
+    "tags": [
+      "carvedilol",
+      "acute-kidney-injury"
+    ],
+    "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147954",
+    "title": "Triglyceride-Glucose Index, Systolic Blood Pressure, and Risk of Tubular Atrophy/Interstitial Fibrosis in IgA Nephropathy",
+    "subtitle": "American journal of nephrology · 2026",
+    "summary": "In patients with IgAN, the TyG index was independently associated with the risk of TA/IF and SBP partially mediating this relationship. The developed nomogram, consisting of TyG index, SBP, and other conventional risk factors, provides a practical tool for risk stratification of TA/IF and guidance on IgAN management.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147954/",
+    "tags": [
+      "glomerulonephritis-iga",
+      "triglycerides",
+      "blood-pressure",
+      "blood-glucose"
+    ],
+    "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147953",
+    "title": "The Effect of Febuxostat on Kidney Outcomes in Patients with Chronic Kidney Disease and Asymptomatic Hyperuricemia: A Target Trial Emulation",
+    "subtitle": "American journal of nephrology · 2026",
+    "summary": "In patients with stage 3-4 CKD and asymptomatic hyperuricemia, initiation of febuxostat was not associated with kidney outcomes, all-cause mortality, or MACE. Further studies are warranted to validate these findings.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147953/",
+    "tags": [
+      "febuxostat",
+      "hyperuricemia",
+      "renal-insufficiency-chronic",
+      "gout-suppressants"
+    ],
+    "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147951",
+    "title": "Deep Learning-Based Quantification of Residual Blood Clots in Single-Use Dialyzers Using Bedside Mobile-Captured Images",
+    "subtitle": "American journal of nephrology · 2026",
+    "summary": "Our approach effectively detects residual blood clots in dialyzers using ConvNeXt by leveraging image data from both ends. The use of explainable AI tools confirmed the model's ability to accurately identify blood clots by focusing on relevant regions.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147951/",
+    "tags": [
+      "renal-dialysis",
+      "deep-learning",
+      "thrombosis",
+      "kidney-failure-chronic"
+    ],
+    "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147950",
+    "title": "Elevated Glycerol-3-Phosphate in Patients Undergoing Hemodialysis: Associations with Phosphate and Fibroblast Growth Factor 23",
+    "subtitle": "American journal of nephrology · 2026",
+    "summary": "Even in patients with kidney failure, G-3-P may rise in response to phosphate retention and act as a regulator of FGF23 production. Further studies are needed to test these hypotheses and determine whether the apparently nonfunctioning kidney retains the capacity to produce G-3-P.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147950/",
+    "tags": [
+      "fibroblast-growth-factors",
+      "renal-dialysis",
+      "glycerophosphates",
+      "phosphates"
+    ],
+    "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147949",
+    "title": "Anti-Phospholipase A2 Receptor Antibody Trajectories for Predicting Prognosis in Patients with Phospholipase A2 Receptor-Associated Membranous Nephropathy",
+    "subtitle": "American journal of nephrology · 2026",
+    "summary": "Serum anti-PLA2R antibody trajectories represent a robust prognosis biomarker in MN, useful for risk stratification and clinical decision-making. Patients with high-stable or rising antibody trajectories require heightened clinical attention due to significantly increased risks of renal function decline, clinical…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147949/",
+    "tags": [
+      "glomerulonephritis-membranous",
+      "receptors-phospholipase-a2",
+      "autoantibodies"
+    ],
+    "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147948",
+    "title": "Efficacy and Safety of Finerenone in Patients with Idiopathic Membranous Nephropathy: A Multicentre, Prospective-Retrospective Real-World Study",
+    "subtitle": "American journal of nephrology · 2026",
+    "summary": "In combination with ACEIs or ARBs, finerenone appeared to reduce proteinuria in IMN patients with or without immunosuppressive therapy. Serum potassium did not exceed 5.5 mmol/L in any cases.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147948/",
+    "tags": [
+      "glomerulonephritis-membranous",
+      "proteinuria",
+      "naphthyridines",
+      "mineralocorticoid-receptor-antagonists"
+    ],
+    "date": "2026-12-02T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -511,6 +670,81 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43149221",
+    "title": "Buttonhole versus rope-ladder cannulation techniques for arteriovenous fistula access in adult patients undergoing hemodialysis: An updated systematic review and meta-analysis of infectious, vascular, pain, and quality-of-life outcomes",
+    "subtitle": "Journal of vascular nursing : official publication of the Society for Peripheral Vascular Nursing · 2026",
+    "summary": "These findings suggest that the choice of cannulation technique for Arteriovenous Fistula in Hemodialysis should consider the trade-off between infection risk and vascular access preservation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149221/",
+    "tags": [
+      "renal-dialysis",
+      "quality-of-life",
+      "arteriovenous-shunt-surgical",
+      "catheterization"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43149218",
+    "title": "A single-needle distal return strategy in the peri-procedural period of percutaneous angioplasty for arteriovenous fistula: A propensity-matched study on reducing adverse events and healthcare utilization",
+    "subtitle": "Journal of vascular nursing : official publication of the Society for Peripheral Vascular Nursing · 2026",
+    "summary": "Implementing a peri‑procedural SNDR protocol significantly enhanced dialysis safety, was associated with elimination of temporary catheter use (although this difference did not reach statistical significance with p = 0.13), improved patient experience and dialysis efficacy, and reduced short-term reinterventions. This…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149218/",
+    "tags": [
+      "arteriovenous-shunt-surgical",
+      "angioplasty",
+      "renal-dialysis",
+      "patient-acceptance-of-health-care"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43147561",
+    "title": "Eplerenone After Kidney Transplant From Expanded Criteria Donors: A Randomized Clinical Trial",
+    "subtitle": "JAMA network open · 2026",
+    "summary": "In this randomized clinical trial of recipients of kidney allografts from ECDs, short-term perioperative eplerenone did not significantly improve graft function at 3 months. However, because the 95% CI was wide and remained compatible with a potentially clinically meaningful benefit, these findings should be…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147561/",
+    "tags": [
+      "eplerenone",
+      "kidney-transplantation",
+      "mineralocorticoid-receptor-antagonists",
+      "tissue-donors"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43146954",
+    "title": "Impact of a Three-Dimensional Peritoneal Dialysis Educational Model on Patient Decision-Making and Learning Motivation",
+    "subtitle": "Journal of renal care · 2026",
+    "summary": "Additional simulator education was followed by higher knowledge scores, favourable model ratings and an immediate change in expressed modality preference. Controlled studies with follow-up are needed to assess the model's independent contribution to treatment decisions and actual dialysis initiation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146954/",
+    "tags": [
+      "peritoneal-dialysis",
+      "decision-making",
+      "patient-education-as-topic",
+      "motivation"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43144566",
+    "title": "Cystatin C-based eGFR and incident stroke in non-obese Chinese adults with preserved creatinine-based eGFR",
+    "subtitle": "Blood pressure · 2026",
+    "summary": "We examined whether cystatin C-based eGFR was associated with incident stroke among non-obese Chinese adults with preserved eGFR.We used the 2015 biomarker wave of the China Health and Retirement Longitudinal Study as baseline and followed participants through 2018 and 2020. The approximate Cox sensitivity model gave…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144566/",
+    "tags": [
+      "cystatin-c",
+      "glomerular-filtration-rate",
+      "stroke",
+      "creatinine"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4110,232 +4344,6 @@
       "glycemic-control"
     ],
     "date": "2026-11-19T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43092976",
-    "title": "Effect of Perioperative Glutamine Supplementation on Acute Kidney Injury in Infants Undergoing Elective Cardiac Surgery: A Randomized Controlled Trial",
-    "subtitle": "Nutrients · 2026",
-    "summary": "Secondary outcomes included the requirement for peritoneal dialysis (PD), diuretic use, serum creatinine (Scr), neutrophil gelatinase-associated lipocalin (NGAL), cystatin C, procalcitonin, and the lengths of ICU and hospital stay.The incidence of KDIGO-defined AKI was lower in the GLN group than in the control group…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43092976/",
-    "tags": [
-      "acute-kidney-injury",
-      "glutamine",
-      "cardiac-surgical-procedures",
-      "perioperative-care"
-    ],
-    "date": "2026-11-19T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43092017",
-    "title": "Exploratory Plasma Multiomic Profiles Associated with Chronic Kidney Disease in Patients with Severe Aortic Stenosis",
-    "subtitle": "International journal of molecular sciences · 2026",
-    "summary": "Therefore, characterizing circulating molecular differences associated with CKD in patients with AS may help define the molecular phenotype of this high-risk comorbidity. Our findings show differences in the circulating proteomic and metabolomic profiles of patients with AS with and without CKD, suggesting that…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43092017/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "aortic-valve-stenosis"
-    ],
-    "date": "2026-11-19T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43091668",
-    "title": "Proliferative Lupus Nephritis in Patients with Minimal Urinary Abnormalities: A Narrative Review",
-    "subtitle": "Medicina (Kaunas, Lithuania) · 2026",
-    "summary": "Available studies report proliferative lesions in a variable but significant proportion of patients with proteinuria below the 0.5 g/day threshold currently recommended by major guidelines for biopsy indication, raising concerns about delayed diagnosis and treatment. The cumulative evidence suggests that current…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43091668/",
-    "tags": [
-      "lupus-nephritis"
-    ],
-    "date": "2026-11-19T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43089465",
-    "title": "Multiscale Transcriptomic Analysis of IgA Nephropathy Identifies SLC3A2 as a Key Disulfidptosis-Related Gene in Proximal Tubules",
-    "subtitle": "Genes · 2026",
-    "summary": "Finally, we performed pseudotime and virtual knockout analyses on proximal tubular clusters to map the hub genes onto the injury trajectory and regulatory network.: Among the 14 evaluated cellular stress programs, disulfidptosis emerged as the most prominently up-regulated transcriptomic signature. Virtual knockout…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43089465/",
-    "tags": [
-      "disulfidptosis",
-      "kidney-tubules-proximal",
-      "glomerulonephritis-iga",
-      "transcriptome"
-    ],
-    "date": "2026-11-19T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43055978",
-    "title": "TRIM21 drives ferroptosis in sepsis-induced acute kidney injury through ubiquitination-dependent degradation of SIRT5",
-    "subtitle": "Molecular biology reports · 2026",
-    "summary": "This study identifies TRIM21 as a previously unrecognized regulator of ferroptosis in S-AKI, at least partly, via promoting ubiquitination and degradation of SIRT5 in renal tubular epithelial cells. However, because whole-body TRIM21 knockout mice were used, the renal protection observed in vivo cannot be solely…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43055978/",
-    "tags": [
-      "ferroptosis",
-      "sepsis",
-      "acute-kidney-injury",
-      "sirtuins"
-    ],
-    "date": "2026-11-19T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43128822",
-    "title": "Clinical and laboratory predictors of lupus nephritis pathological class and induction treatment response: a retrospective cohort study with multivariable predictive modeling",
-    "subtitle": "Frontiers in immunology · 2026",
-    "summary": "Baseline eGFR, urinary red blood cell count, anti-dsDNA antibody, and anti-C1q antibody provide a non-invasive means to estimate the likelihood of proliferative LN and may help prioritize patients for timely renal biopsy; however, given the moderate discrimination of the present models, these markers are intended to…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43128822/",
-    "tags": [
-      "lupus-nephritis"
-    ],
-    "date": "2026-11-18T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43128669",
-    "title": "Diabetic kidney disease and acute kidney injury: mortality trends, genetic evidence, and real-world laboratory corroboration",
-    "subtitle": "Frontiers in endocrinology · 2026",
-    "summary": "The mortality burden among patients with coexisting DKD and AKI has substantially increased over the past 25 years and is projected to continue rising. These multiple-cause-of-death data do not establish deaths attributable to the combination.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43128669/",
-    "tags": [
-      "acute-kidney-injury",
-      "diabetic-nephropathies"
-    ],
-    "date": "2026-11-18T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43128498",
-    "title": "Long-term kidney outcomes after new-onset type 2 diabetes in adults with preserved kidney function and no albuminuria: a nationwide cohort study",
-    "subtitle": "Frontiers in endocrinology · 2026",
-    "summary": "Although the average annual eGFR decline in newly diagnosed type 2 diabetes was modestly greater than that in the general population, the absolute cumulative risk of the composite kidney outcome was meaningfully higher over long-term follow-up. Substantial heterogeneity in eGFR trajectories suggests that average…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43128498/",
-    "tags": [
-      "diabetes-mellitus-type-2",
-      "albuminuria",
-      "diabetic-nephropathies",
-      "kidney"
-    ],
-    "date": "2026-11-18T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43128386",
-    "title": "Gut-derived indole-3-propionic acid attenuates high-glucose-induced tubular epithelial cell injury partly through the TNFSF9-JAK1/STAT5 Axis",
-    "subtitle": "Frontiers in endocrinology · 2026",
-    "summary": "TNFSF9 contributes to high-glucose-associated tubular epithelial injury and may participate in reciprocal regulation with JAK1/STAT5 signaling. The clinical metabolic findings and cell-based experiments suggest a potential relationship between gut-derived IPA and TNFSF9-associated tubular injury.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43128386/",
-    "tags": [
-      "stat5-transcription-factor",
-      "epithelial-cells",
-      "glucose",
-      "janus-kinase-1"
-    ],
-    "date": "2026-11-18T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43092957",
-    "title": "Reframing the Trimethylamine-Trimethylamine N-Oxide Axis in Chronic Kidney Disease: A Life-Course Perspective",
-    "subtitle": "Nutrients · 2026",
-    "summary": "Elevated circulating trimethylamine N-oxide (TMAO) is a well-established biomarker of cardiorenal risk; however, accumulating evidence reveals a \"causality paradox\" that supports a paradigm shift toward the integrated trimethylamine (TMA)-TMAO axis. Finally, we propose a four-stage cyclic precision medicine framework…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43092957/",
-    "tags": [
-      "methylamines",
-      "renal-insufficiency-chronic"
-    ],
-    "date": "2026-11-18T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43091656",
-    "title": "Association Between Estimated Glomerular Filtration Rate and Local Carotid Arterial Stiffness in a Cardiometabolic Risk Population",
-    "subtitle": "Medicina (Kaunas, Lithuania) · 2026",
-    "summary": "Age, diabetes, and blood pressure were associated with higher PWVβ. However, pressure analyses were secondary and could not distinguish physiological pressure dependence from associations arising through shared calculation inputs.The study did not identify an independent cross-sectional eGFR-PWVβ association.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43091656/",
-    "tags": [
-      "glomerular-filtration-rate",
-      "vascular-stiffness",
-      "carotid-arteries"
-    ],
-    "date": "2026-11-18T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43069921",
-    "title": "Proteinuria Reduction and Preservation of Renal Function During 9 months of Targeted-Release Budesonide (Nefecon) in IgA Nephropathy: A Single-Centre Real-World Observational Study",
-    "subtitle": "Drug design, development and therapy · 2026",
-    "summary": "In routine practice, 9 months of Nefecon was associated with a reduction in proteinuria that was sustained throughout the treatment period, with stable renal function, in a real-world IgAN population. Because of the retrospective, single-centre, single-arm design, the relatively short follow-up without post-treatment…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43069921/",
-    "tags": [
-      "glomerulonephritis-iga",
-      "proteinuria",
-      "budesonide",
-      "kidney"
-    ],
-    "date": "2026-11-18T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43049943",
-    "title": "Urinary exosomal C5b-9 as a non-invasive biomarker for diagnosis and monitoring of pediatric IgA nephropathy: a single-center prospective study",
-    "subtitle": "European journal of pediatrics · 2026",
-    "summary": "Urinary exosomal C5b-9 may have potential as a non-invasive biomarker for diagnosing IgAN and predicting early treatment response in children. These exploratory findings suggest clinical utility and require external validation in larger cohorts.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43049943/",
-    "tags": [
-      "glomerulonephritis-iga",
-      "complement-membrane-attack-complex",
-      "exosomes"
-    ],
-    "date": "2026-11-18T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43121558",
-    "title": "Case Report: Severe lupus-like immune-complex glomerulonephritis with de novo anti-dsDNA, anti-SSA/Ro and anti-SSB/La seroconversion after low cumulative exposure to sulfasalazine",
-    "subtitle": "Frontiers in immunology · 2026",
-    "summary": "Kidney biopsy demonstrated diffuse lupus nephritis, ISN/RPS class IV(A), with full-house immunofluorescence, subendothelial deposits on electron microscopy, an activity index of 8 of 24 and a chronicity index of 1 of 12, an almost purely acute lesion carrying no chronic damage. After corticosteroids and a single…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121558/",
-    "tags": [
-      "sulfasalazine",
-      "antibodies-antinuclear",
-      "immune-complex-diseases",
-      "glomerulonephritis"
-    ],
-    "date": "2026-11-17T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43092939",
-    "title": "Association of Serum Zinc with Infection Risk in Patients Undergoing Maintenance Hemodialysis: The Osaka Dialysis Complication Study (ODCS)",
-    "subtitle": "Nutrients · 2026",
-    "summary": "Each 5 μg/dL higher serum zinc level was associated with a lower risk of respiratory infection hospitalization (subdistribution hazard ratio, 0.876; 95% confidence interval, 0.787-0.974;= 0.014), with a significant interaction between serum zinc and albumin category (for interaction = 0.020). No significant…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43092939/",
-    "tags": [
-      "renal-dialysis",
-      "zinc",
-      "respiratory-tract-infections",
-      "infections"
-    ],
-    "date": "2026-11-17T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43043938",
-    "title": "Cardiometabolic multimorbidity and associated clinical, lifestyle and genetic factors among Ghanaian patients",
-    "subtitle": "PloS one · 2026",
-    "summary": "In this Ghanaian cohort, cardiometabolic multimorbidity is highly prevalent and appears to be driven predominantly by modifiable risk factors, particularly obesity. Immediate gains are likely from integrated risk factor management; however, genetic findings are exploratory and require replication in larger,…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43043938/",
-    "tags": [
-      "life-style",
-      "metabolic-syndrome",
-      "hypertension",
-      "diabetes-mellitus-type-2"
-    ],
-    "date": "2026-11-17T00:00:00.000Z",
     "pinned": false
   }
 ]

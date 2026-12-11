@@ -72,6 +72,36 @@
     "pinned": false
   },
   {
+    "id": "pmid-43165849",
+    "title": "DNA-driven lactate accumulation promotes NF-κB activation through regulating IκBα lactylation in lupus nephritis",
+    "subtitle": "Autoimmunity · 2026",
+    "summary": "We found that SLE plasma and self-DNA increased glucose metabolism and lactate accumulation while reducing mitochondrial respiration of endothelial cells. In humanized SLE chimeras, inhibition of lactate production effectively reduced renal inflammatory gene expression and alleviated disease progression.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165849/",
+    "tags": [
+      "lupus-nephritis",
+      "nf-kappab-inhibitor-alpha",
+      "lactic-acid",
+      "nf-kappa-b"
+    ],
+    "date": "2026-12-31T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43165740",
+    "title": "Amelioration of cisplatin-induced nephrotoxicity via empagliflozin loaded chitosan-functionalized mesoporous nanoparticles",
+    "subtitle": "Drug delivery · 2026",
+    "summary": "In a CP-induced acute kidney injury rat model, EMPA-CS-MSNs markedly improved renal function, reducing serum creatinine, BUN, KIM-1, and NGAL by 64.1%, 63.1%, 54.0%, and 54.4%, respectively. The nanoformulation was also associated with restoration of the SIRT1/AMPK/PGC-1α signaling axis, enhanced antioxidant defenses…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165740/",
+    "tags": [
+      "benzhydryl-compounds",
+      "chitosan",
+      "nanoparticles",
+      "cisplatin"
+    ],
+    "date": "2026-12-31T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43018129",
     "title": "SCF-cyclin F ubiquitin ligase attenuates diabetic kidney disease podocyte injury by targeting EIF4A3 for ubiquitination and degradation to suppress circ_0000285 expression",
     "subtitle": "Autoimmunity · 2026",
@@ -173,6 +203,36 @@
       "kidney"
     ],
     "date": "2026-12-30T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43167418",
+    "title": "IL-27-induced PGLYRP1 protects against sepsis-associated acute kidney injury through regulation of mitochondrial quality control and immunometabolic remodeling",
+    "subtitle": "Inflammation research : official journal of the European Histamine Research Society ... [et al.] · 2026",
+    "summary": "PGLYRP1 acts as a previously unrecognized immunometabolic checkpoint linking innate immune signaling to mitochondrial quality control in macrophages. Activation of the IL-27-PGLYRP1 axis restores macrophage mitophagy and metabolic balance, limiting tubular injury in SA-AKI.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167418/",
+    "tags": [
+      "sepsis",
+      "acute-kidney-injury",
+      "mitochondria",
+      "carrier-proteins"
+    ],
+    "date": "2026-12-10T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43167288",
+    "title": "Patient iPSC-derived proximal tubule-on-a-chip model captures flow-responsive epithelial phenotypes associated with ADPKD",
+    "subtitle": "Communications biology · 2026",
+    "summary": "Relative to wild-type chips, ADPKD chips show altered primary cilia morphology, impaired flow-induced calcium signaling, altered cAMP regulation, increased proliferation, and enhanced chloride transport. Apical flow increases ciliation and elicits calcium transients in wild-type chips, whereas these responses are…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167288/",
+    "tags": [
+      "polycystic-kidney-autosomal-dominant",
+      "induced-pluripotent-stem-cells",
+      "kidney-tubules-proximal",
+      "epithelial-cells"
+    ],
+    "date": "2026-12-10T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -915,6 +975,31 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43167028",
+    "title": "[Kidney transplantation in Tunisia: forty years of experience]",
+    "subtitle": "Soins; la revue de reference infirmiere · 2026",
+    "summary": "However, further development of kidney transplantation remains limited by the low availability of deceased-donor organs, growing needs, and the lack of comprehensive national registries. Key priorities for improving access include strengthening deceased organ donation, optimizing organ allocation, establishing…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167028/",
+    "tags": [
+      "kidney-transplantation"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43165173",
+    "title": "Normoalbuminuria and Adverse Outcomes in Patients With Chronic Kidney Disease",
+    "subtitle": "JAMA network open · 2026",
+    "summary": "In this nationwide cohort study of patients with CKD and baseline ACR of less than 3 mg/mmol, higher normoalbuminuria levels and their dynamic trajectories were associated with increased risks of death, cardiovascular events, and CKD progression. Optimal threshold for therapeutic management remains to be determined.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165173/",
+    "tags": [
+      "albuminuria",
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4268,90 +4353,6 @@
       "hyperthermic-intraperitoneal-chemotherapy"
     ],
     "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42448446",
-    "title": "Novel biomarkers for acute kidney injury in high-risk pediatric populations: a systematic review",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Observational studies and randomized trials assessing diagnostic biomarkers for AKI in high-risk pediatric populations were included, while studies limited to traditional biomarkers, adult populations, or non-original research were excluded. The review further discusses the integration of novel biomarkers within…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42448446/",
-    "tags": [
-      "biomarkers",
-      "acute-kidney-injury"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42443728",
-    "title": "Impact of dual antiplatelet therapy duration after percutaneous coronary intervention on outcomes in acute coronary syndrome patients with and without chronic kidney disease: a nationwide cohort study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "In patients undergoing PCI for ACS, no clear association was observed between longer DAPT duration and reduced cardiovascular events. In prespecified subgroup analyses, prolonged DAPT was associated with a higher incidence of bleeding events among patients with claims-defined CKD; however, this finding should be…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42443728/",
-    "tags": [
-      "acute-coronary-syndrome",
-      "percutaneous-coronary-intervention",
-      "renal-insufficiency-chronic",
-      "platelet-aggregation-inhibitors"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42443716",
-    "title": "Combined podocyte, fibrotic and echocardiographic correlates of an operationally defined subclinical cardiorenal phenotype in chronic kidney disease: an exploratory study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "In addition to transthoracic echocardiography at rest and after exercise, biomarkers of podocyte injury (urinary nephrin), fibrosis (urinary type IV collagen and serum galectin-3), cardiac wall stress (serum NT-proBNP) and renal filtration/cardiovascular risk integration (serum cystatin C) were assessed. These…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42443716/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "podocytes",
-      "cardio-renal-syndrome"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43153381",
-    "title": "Acute kidney injury risk increases before and remains elevated after dementia diagnosis: a nationwide cohort study",
-    "subtitle": "Age and ageing · 2026",
-    "summary": "AKI risk increased several years before dementia diagnosis, peaked around the time of diagnosis and remained elevated thereafter. These findings suggest that renal vulnerability may be an integral component of the dementia trajectory and highlight opportunities for AKI prevention and monitoring throughout dementia…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43153381/",
-    "tags": [
-      "acute-kidney-injury",
-      "dementia"
-    ],
-    "date": "2026-11-30T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43130301",
-    "title": "Acute kidney injury triggered by star fruit ingestion in a patient with chronic kidney disease: a case report",
-    "subtitle": "Einstein (Sao Paulo, Brazil) · 2026",
-    "summary": "This report describes a case of acute kidney injury associated with excessive ingestion of star fruit juice in a patient with pre-existing chronic kidney disease. An 80-year-old man with stage G3a chronic kidney disease, type 2 diabetes mellitus, and controlled systemic arterial hypertension presented with severe…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43130301/",
-    "tags": [
-      "acute-kidney-injury",
-      "averrhoa",
-      "renal-insufficiency-chronic",
-      "fruit-and-vegetable-juices"
-    ],
-    "date": "2026-11-30T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43128066",
-    "title": "[Hypercalcaemic crisis in a kidney transplant patient with pneumocystis pneumonia]",
-    "subtitle": "Ugeskrift for laeger · 2026",
-    "summary": "Pneumocystis pneumonia (PCP) is a dangerous opportunistic fungal infection affecting immunocompromised patients. In this case report, a PCP-related hypercalcaemic crisis is presented, illustrating why PCP should be considered in immunocompromised patients presenting with unexplained hypercalcaemia.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43128066/",
-    "tags": [
-      "pneumonia-pneumocystis",
-      "kidney-transplantation",
-      "hypercalcemia"
-    ],
-    "date": "2026-11-30T00:00:00.000Z",
     "pinned": false
   }
 ]

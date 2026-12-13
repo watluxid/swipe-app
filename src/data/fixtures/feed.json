@@ -1,5 +1,18 @@
 [
   {
+    "id": "pmid-43170159",
+    "title": "Mechanobiology in diabetic kidney disease: Emerging mechanisms and therapeutic implications (Review)",
+    "subtitle": "International journal of molecular medicine · 2027",
+    "summary": "Emerging evidence indicates that mechanical forces, including glomerular hyperfiltration, altered hemodynamics, and extracellular matrix (ECM) stiffening, serve critical roles in DKD progression. Mechanosensors such as Piezo1, integrins and transient receptor potential channels detect mechanical stimuli and relay them…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170159/",
+    "tags": [
+      "diabetic-nephropathies",
+      "mechanotransduction-cellular"
+    ],
+    "date": "2027-02-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43161010",
     "title": "Triple-interaction click-chemistry capillary microextraction coupled with CE-MS/MS for antibody-free quantification of intact parathyroid hormone and antagonistic fragments in CKD patient serum",
     "subtitle": "Analytica chimica acta · 2027",
@@ -203,6 +216,20 @@
       "kidney"
     ],
     "date": "2026-12-30T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43170476",
+    "title": "Intradialytic Hypotension Prediction in Patients With End-Stage Renal Disease: Multimodal Data Integration Approach Study With Clustering and Augmentation",
+    "subtitle": "JMIR medical informatics · 2026",
+    "summary": "In this single-center retrospective study, the IMCA-IDH framework was associated with improved performance for rare symptomatic IDH prediction under severe class imbalance by integrating patient clustering, multimodal augmentation, and cluster-specific fusion modeling. This framework may provide a useful strategy for…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170476/",
+    "tags": [
+      "renal-dialysis",
+      "hypotension",
+      "kidney-failure-chronic"
+    ],
+    "date": "2026-12-10T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -449,6 +476,20 @@
       "adipose-tissue"
     ],
     "date": "2026-12-07T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43169517",
+    "title": "Severe Nephropathy and Advanced Renal Failure in a Patient with Suspected Wolfram Syndrome: A Case Report",
+    "subtitle": "International medical case reports journal · 2026",
+    "summary": "This case highlights that severe urinary tract involvement in clinically suspected Wolfram syndrome can progress to end-stage renal disease, emphasizing the critical need for comprehensive screening and multidisciplinary management.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169517/",
+    "tags": [
+      "wolfram-syndrome",
+      "kidney-failure-chronic",
+      "hydronephrosis"
+    ],
+    "date": "2026-12-06T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -975,6 +1016,63 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43170395",
+    "title": "Challenges in Noninvasive Biomarker Profiling of Subclinical Acute Rejection in Pediatric Kidney Transplantation",
+    "subtitle": "Pediatric transplantation · 2026",
+    "summary": "In this multicenter pilot study, we could not conclude whether GEP, dd-cfDNA, or TTV viral load discriminated SCAR (predominantly SC-B-TCMR) from normal surveillance biopsies in children. Children may require alternative biomarkers or diagnostic cutoffs for SCAR than those currently validated in adults.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170395/",
+    "tags": [
+      "kidney-transplantation",
+      "graft-rejection",
+      "gene-expression-profiling"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43170165",
+    "title": "A National Roadmap Toward Effective Deceased Donor Kidney Transplantation in Egypt: If Not Now, When? A Policy Perspective",
+    "subtitle": "Clinical transplantation · 2026",
+    "summary": "Recent national developments, including the publication of the Egyptian clinical practice guidelines for deceased donor transplantation, expansion of transplant infrastructure, and increasing public awareness initiatives, provide a unique opportunity to establish a national deceased donor transplantation program.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170165/",
+    "tags": [
+      "kidney-transplantation",
+      "tissue-and-organ-procurement",
+      "tissue-donors",
+      "health-policy"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43168436",
+    "title": "Co-Creating Person-Centred Solutions for Home-Based Dialysis Modality Decision-Making Through Design Thinking: A Scandinavian Study",
+    "subtitle": "Health expectations : an international journal of public participation in health care and health policy · 2026",
+    "summary": "Co-creative design thinking enabled patients with chronic kidney disease and healthcare professionals to collaboratively identify needs and prioritise solutions to strengthen person-centred care when deciding on a dialysis modality. A structured conversation tool to elicit patients' needs and circumstances received…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168436/",
+    "tags": [
+      "patient-centered-care",
+      "decision-making",
+      "hemodialysis-home",
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43168159",
+    "title": "Hemodynamic interventions for glomerular proteinuria: from lifestyle measures to multipillar combination therapy",
+    "subtitle": "Renal failure · 2026",
+    "summary": "FIND-CKD demonstrated benefits of finerenone on eGFR slope and albuminuria in CKD without diabetes, while the pooled INFINITY analysis reported a 24% reduction in a major kidney composite outcome across the studied populations. ROTATE-3 and CONFIDENCE demonstrated greater albuminuria reductions with combined SGLT2…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168159/",
+    "tags": [
+      "renal-insufficiency-chronic",
+      "proteinuria"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4250,107 +4348,6 @@
       "calcinosis",
       "kidney-failure-chronic",
       "cardiovascular-diseases"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42476945",
-    "title": "Activation of the TGF-β1/HIPK2 signaling pathway exacerbates EMT injury in renal tubular epithelial cells in diabetic kidney disease",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Here, we reveal that renal interstitial fibrosis (RIF) and EMT constitute important pathological foundations for DKD progression, validated in both clinical DKD patients and DKD mouse models. Here, we found that inhibiting HIPK2 expression significantly delayed EMT progression and improved RIF in DKD.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42476945/",
-    "tags": [
-      "epithelial-mesenchymal-transition",
-      "diabetic-nephropathies",
-      "protein-serine-threonine-kinases",
-      "transforming-growth-factor-beta1"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42473685",
-    "title": "Fibrinogen-like protein 2-complement C3 interaction exacerbates tubular inflammation in acute kidney injury by elevating complement C3a levels",
-    "subtitle": "Renal failure · 2026",
-    "summary": "In contrast, knockdown of FGL2 resulted in a marked decline in C3a levels, which not only conferred a substantial protective effect against hypoxia/reoxygenation-induced injury in tubular cells but also effectively alleviated kidney injury in mice. Targeting FGL2 may hold potential prevention and treatment strategy…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42473685/",
-    "tags": [
-      "fibrinogen",
-      "acute-kidney-injury",
-      "complement-c3",
-      "complement-c3a"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42472673",
-    "title": "Predictive modeling of fluid status in hemodialysis: model development and internal validation using the MONitoring dialysis outcomes (MONDO) global database",
-    "subtitle": "Renal failure · 2026",
-    "summary": "These findings indicate that fluid volume compartments can be reliably estimated from routinely collected clinical data and history BIS measurements, offering valuable support for interim assessment of fluid status between scheduled BIS measurements.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42472673/",
-    "tags": [
-      "renal-dialysis",
-      "body-water",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42464731",
-    "title": "Predictive value of the uric acid to high-density cholesterol ratio (UHR) combined with intact parathyroid hormone for protein-energy wasting after incident hemodialysis: a multicenter study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Trajectory analysis showed that both rapidly increasing and decreasing UHR patterns with higher mean levels were linked to the lowest PEW risk. UHR and iPTH were associated with PEW risk within specific ranges.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42464731/",
-    "tags": [
-      "parathyroid-hormone",
-      "renal-dialysis",
-      "uric-acid",
-      "protein-energy-malnutrition"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42459055",
-    "title": "Association of CBC‑derived inflammation indices with prevalent CKD: a cross‑sectional analysis of a Chinese data set and NHANES",
-    "subtitle": "Annals of medicine · 2026",
-    "summary": "Elevated SIRI, NLR, and NMLR are associated with prevalent CKD, suggesting systemic inflammation may play a role, yet prospective studies are required to establish temporality and causality.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42459055/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "inflammation"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42449509",
-    "title": "The relationship between the non-high-density lipoprotein cholesterol to high-density lipoprotein cholesterol ratio and tubular atrophy/interstitial fibrosis in patients with IgA nephropathy",
-    "subtitle": "Renal failure · 2026",
-    "summary": "The association between NHHR and T lesions was assessed using Spearman's rank correlation analysis, binary logistic regression analysis, restricted cubic spline (RCS) analysis, receiver operating characteristic (ROC) curve analysis, and subgroup analysis.Compared to the lowest quartile (Q1), the highest NHHR quartile…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42449509/",
-    "tags": [
-      "glomerulonephritis-iga",
-      "kidney-tubules",
-      "cholesterol-hdl",
-      "cholesterol"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42449199",
-    "title": "Acute kidney injury after cytoreductive surgery and HIPEC: incidence and timing in a 10-year single-center cohort",
-    "subtitle": "International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group · 2026",
-    "summary": "AKI was frequent after CRS-HIPEC, and more than one third of cases peaked beyond the first 48 h. These findings support postoperative renal surveillance through POD 5.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42449199/",
-    "tags": [
-      "acute-kidney-injury",
-      "cytoreduction-surgical-procedures",
-      "hyperthermic-intraperitoneal-chemotherapy"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

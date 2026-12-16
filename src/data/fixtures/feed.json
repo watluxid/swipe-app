@@ -633,6 +633,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43176645",
+    "title": "Myostatin, Muscle Strength, Muscle Mass and Clinical Status in Male Patients with Advanced Chronic Kidney Disease: A Pilot Study",
+    "subtitle": "Cells · 2026",
+    "summary": "Additionally, a trend toward a positive association between serum myostatin concentrations and lean tissue mass (LTM) was observed in the study group.The relationships between serum myostatin and muscle strength assessed by HGS and FTSST are not the same in men with advanced CKD not treated with dialysis, which…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176645/",
+    "tags": [
+      "myostatin",
+      "muscle-strength",
+      "renal-insufficiency-chronic",
+      "muscle-skeletal"
+    ],
+    "date": "2026-12-04T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43150529",
     "title": "Hydralazine-induced ANCA-associated vasculitis with lupus-like immune-complex nephritis presenting as suspected pulmonary-renal syndrome: A case report",
     "subtitle": "Medicine · 2026",
@@ -792,6 +807,21 @@
       "anticoagulants"
     ],
     "date": "2026-12-04T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43176401",
+    "title": "Exercise Mimetic Potential of Thrombospondin-1 in Chronic Kidney Disease-Associated Cardiovascular Dysfunction",
+    "subtitle": "International journal of molecular sciences · 2026",
+    "summary": "Physical exercise has emerged as a beneficial non-pharmacological intervention in CKD and associated cardiovascular disease, improving functional capacity, endothelial health, and cardiac remodelling. This review summarises the current understanding of the molecular mechanisms by which exercise improves renal and CV…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176401/",
+    "tags": [
+      "thrombospondin-1",
+      "renal-insufficiency-chronic",
+      "cardiovascular-diseases",
+      "exercise"
+    ],
+    "date": "2026-12-03T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4314,35 +4344,6 @@
       "renal-dialysis",
       "kidney-failure-chronic",
       "dialysis-solutions"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42549818",
-    "title": "Development of a nomogram for predicting hyperkalemia in advanced chronic kidney disease",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Independent predictors included higher serum creatinine, calcium, and age, while higher sodium levels, hemoglobin, obesity, and thiazide use were associated with lower risk. These findings provide validated, sex-specific nomograms that enable individualized risk prediction of HyperK in advanced CKD, supporting…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42549818/",
-    "tags": [
-      "nomograms",
-      "hyperkalemia",
-      "renal-insufficiency-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42548161",
-    "title": "Clinicopathological features and outcomes of glomerular microangiopathy: a retrospective cohort study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "The most common primary diseases were idiopathic multicenter Castleman disease (iMCD) (31.2%), POEMS (polyneuropathy, organomegaly, endocrinopathy, monoclonal plasma cell disorder, and skin changes) syndrome (21.9%), and exposure to anti-vascular endothelial growth factor (VEGF) agents (21.9%). Treatments targeting…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42548161/",
-    "tags": [
-      "castleman-disease",
-      "kidney-glomerulus",
-      "poems-syndrome",
-      "acute-kidney-injury"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

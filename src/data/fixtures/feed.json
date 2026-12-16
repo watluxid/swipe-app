@@ -605,6 +605,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43175056",
+    "title": "Individualized Medical Nutrition Therapy Across the Chronic Kidney Disease Trajectory: From Conservative Management to Maintenance Dialysis",
+    "subtitle": "Nutrients · 2026",
+    "summary": "It addresses the nutritional disturbances associated with CKD and the role of nutritional support when dietary counselling alone is insufficient. Further research is needed to establish effective individualized strategies and strengthen the evidence base for nutritional care across the CKD trajectory.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175056/",
+    "tags": [
+      "renal-dialysis",
+      "nutrition-therapy",
+      "renal-insufficiency-chronic",
+      "conservative-treatment"
+    ],
+    "date": "2026-12-05T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43140010",
     "title": "Extraglomerular post-streptococcal acute glomerulonephritis recognized through concurrent typical disease in a sibling",
     "subtitle": "CEN case reports · 2026",
@@ -4328,21 +4343,6 @@
       "kidney-glomerulus",
       "poems-syndrome",
       "acute-kidney-injury"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42543753",
-    "title": "Electromyographic findings and frailty in hemodialysis vs peritoneal dialysis patients",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Although median FFP scores were similar, frailty distribution and its correlates differed by modality - inflammation in HD, age, and dialysis adequacy in PD. These hypothesis-generating findings warrant larger multicenter evaluation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42543753/",
-    "tags": [
-      "peritoneal-dialysis",
-      "kidney-failure-chronic",
-      "renal-dialysis",
-      "frailty"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

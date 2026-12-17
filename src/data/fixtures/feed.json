@@ -219,6 +219,51 @@
     "pinned": false
   },
   {
+    "id": "pmid-43179586",
+    "title": "Time-Dependent Kinetics and Saturation Dynamics of Interleukin-6 Clearance during Combined HA380 Hemoadsorption and Continuous Renal Replacement Therapy in Sepsis-Associated Acute Kidney Injury",
+    "subtitle": "Blood purification · 2026",
+    "summary": "In patients with SA-AKI undergoing CRRT combined with HA380 hemoadsorption, IL-6 removal was most effective within the first 2 h, and the clearance rate shows an increasing trend from 4 to 12 h and then decreases and declined notably after approximately 12 h, indicating cartridge saturation. These findings suggest…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179586/",
+    "tags": [
+      "acute-kidney-injury",
+      "interleukin-6",
+      "sepsis",
+      "continuous-renal-replacement-therapy"
+    ],
+    "date": "2026-12-12T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43179585",
+    "title": "Changes in Central Venous Oxygen Saturation during Inpatient Hemodialysis",
+    "subtitle": "Blood purification · 2026",
+    "summary": "Continuous intradialytic ScvO2 monitoring is feasible in hospitalized patients and may identify patients at higher risk of hemodynamic instability, especially among those with AKI. ScvO2 may be a useful adjunct for guiding ultrafiltration during inpatient hemodialysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179585/",
+    "tags": [
+      "renal-dialysis",
+      "oxygen-saturation",
+      "acute-kidney-injury",
+      "oxygen"
+    ],
+    "date": "2026-12-12T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43179460",
+    "title": "Drug-associated tubulointerstitial disease signals: a pharmacovigilance study using the FDA adverse event reporting system",
+    "subtitle": "International journal of clinical pharmacy · 2026",
+    "summary": "FAERS identified tubulointerstitial disease signals across several therapeutic classes. Signals consistent across analytical definitions may help pharmacists, prescribers, nephrologists, and medication-safety teams prioritize medication review and validation, but they do not establish incidence, comparative risk, or…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179460/",
+    "tags": [
+      "adverse-drug-reaction-reporting-systems",
+      "pharmacovigilance",
+      "united-states-food-and-drug-administration",
+      "nephritis-interstitial"
+    ],
+    "date": "2026-12-12T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43173169",
     "title": "Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response",
     "subtitle": "Nature communications · 2026",
@@ -530,6 +575,21 @@
       "catheterization"
     ],
     "date": "2026-12-08T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43178927",
+    "title": "Persistent Femoral Osteoporosis Despite Apparent Lumbar BMD Recovery After Kidney Transplantation: A Four-Year DXA Case Report",
+    "subtitle": "International medical case reports journal · 2026",
+    "summary": "Serial DXA interpretation after renal transplantation should integrate site-specific trends, image quality, and structural abnormalities. Femoral neck measurements should be prioritized when lumbar values are discordant or physiologically implausible.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178927/",
+    "tags": [
+      "kidney-transplantation",
+      "osteoporosis",
+      "lumbar-vertebrae",
+      "bone-density"
+    ],
+    "date": "2026-12-07T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4285,65 +4345,6 @@
       "glomerular-filtration-rate",
       "renal-insufficiency-chronic",
       "renal-insufficiency"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42552963",
-    "title": "Indoxyl sulfate exacerbates chronic inflammation and susceptibility to severe infection via modulating T-cell CD73/adenosine signaling in chronic kidney disease",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Indoxyl sulfate disrupts the T-cell CD73/ADO axis, promoting basal microinflammation while impairing anti-infective immunity and exacerbating organ damage during sepsis. Targeting the IS-CD73-ADO pathway offers a therapeutic strategy for restoring immune homeostasis in uremia.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42552963/",
-    "tags": [
-      "adenosine",
-      "t-lymphocytes",
-      "indican",
-      "renal-insufficiency-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42552952",
-    "title": "Proactive iron supplementation alone in patients on chronic hemodialysis is not sufficient",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Intravenous iron supplementation can be given in two forms: one is to replace iron when the iron content or total iron binding capacity saturation (FeSat) is too low, that is, a reactive dosing (RE); or by administering iron on a schedule of weekly proactive dosing (PRO), as recommended by guidelines. Thus, we…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42552952/",
-    "tags": [
-      "renal-dialysis",
-      "anemia-iron-deficiency",
-      "ferric-compounds",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42552947",
-    "title": "Prevention of new-onset chronic kidney disease with renin-angiotensin system blockers in type 2 diabetes with preserved kidney function",
-    "subtitle": "Renal failure · 2026",
-    "summary": "ACEI/ARB therapy was associated with a significantly lower risk of new-onset CKD (HR 0.72; 95% CI 0.60-0.86), with consistent findings after accounting for competing risks (HR 0.73; 95% CI 0.61-0.87) and time-dependent exposure (HR 0.81; 95% CI 0.68-0.96). These findings suggest that RAS blockade may confer early…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42552947/",
-    "tags": [
-      "diabetes-mellitus-type-2",
-      "angiotensin-converting-enzyme-inhibitors",
-      "renal-insufficiency-chronic",
-      "angiotensin-receptor-antagonists"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42549834",
-    "title": "Real-world effectiveness of central dialysis fluid delivery system (CDDS) in maintenance hemodialysis: a retrospective multicenter study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "This study aimed to compare the real-world effectiveness of a central dialysis fluid delivery system (CDDS) with single-patient dialysis delivery systems (SPDDS) in patients undergoing maintenance hemodialysis (MHD), focusing on inflammation markers, nutritional status, and dialysis adequacy. In conclusion, CDDS use…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42549834/",
-    "tags": [
-      "renal-dialysis",
-      "kidney-failure-chronic",
-      "dialysis-solutions"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

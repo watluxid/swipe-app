@@ -219,6 +219,80 @@
     "pinned": false
   },
   {
+    "id": "pmid-43210862",
+    "title": "DynaST-seq enables transcriptome-wide profiling of spatiotemporal dynamics of gene expression in tissues",
+    "subtitle": "Science advances · 2026",
+    "summary": "Herein, we developed DynaST-seq, a method that combines in vivo metabolic RNA labeling, in-tissue chemical nucleoside conversion, and sequencing-based spatial transcriptomics, enabling transcriptome-wide profiling of spatiotemporal gene expression dynamics in tissues. Simultaneous profiling nascent and preexisting RNA…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210862/",
+    "tags": [
+      "gene-expression-profiling",
+      "transcriptome",
+      "acute-kidney-injury",
+      "gene-expression-regulation"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43210609",
+    "title": "Steroid-resistant complement component 1q (C1q) nephropathy in a young male: psychosocial struggles and challenges of rituximab therapy in resource-constrained settings: A case report",
+    "subtitle": "Medicine · 2026",
+    "summary": "Tests showed heavy proteinuria, low albumin, high creatinine, and hematuria, while a kidney biopsy revealed focal segmental glomerulosclerosis with prominent C1q staining on immunofluorescence, pointing to steroid-resistant C1q nephropathy. Proteinuria persisted, and his kidney function kept declining despite…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210609/",
+    "tags": [
+      "rituximab",
+      "complement-c1q",
+      "nephrotic-syndrome",
+      "glomerulosclerosis-focal-segmental"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43210588",
+    "title": "Development and repeated internal validation of machine-learning models for 12-month arteriovenous fistula occlusion in older hemodialysis patients: A retrospective cohort study",
+    "subtitle": "Medicine · 2026",
+    "summary": "The outcome was the first clinically documented AVF occlusion within 12 months. Forty-four participants (15.3%) had AVF occlusion within 12 months; 244 had no occlusion by 12 months, including 25 with a later occlusion.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210588/",
+    "tags": [
+      "renal-dialysis",
+      "machine-learning",
+      "arteriovenous-shunt-surgical",
+      "arteriovenous-fistula"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43209773",
+    "title": "Preconception kidney function and adverse pregnancy outcomes among childbearing-aged women in China: a retrospective cohort study",
+    "subtitle": "Journal of global health · 2026",
+    "summary": "In our study, maternal preconception abnormal eGFR was associated with adverse pregnancy outcomes. These findings suggest that women with eGFR values at either extreme may warrant further comprehensive assessment of kidney function during preconception care, with closer monitoring and timely management if kidney…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209773/",
+    "tags": [
+      "pregnancy-outcome",
+      "glomerular-filtration-rate",
+      "pregnancy-complications"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43200744",
+    "title": "[Dynamic trends and associated factors of novel hypoglycemic agent use in patients with type 2 diabetes mellitus and chronic kidney disease]",
+    "subtitle": "Beijing da xue xue bao. Yi xue ban = Journal of Peking University. Health sciences · 2026",
+    "summary": "The updated guidelines have facilitated the earlier adoption of SGLT2i and GLP-1RA in T2DM patients with CKD. Further efforts are needed to enhance guideline implementation and optimize medication use to improve long-term clinical outcomes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200744/",
+    "tags": [
+      "diabetes-mellitus-type-2",
+      "hypoglycemic-agents",
+      "renal-insufficiency-chronic",
+      "sodium-glucose-transporter-2-inhibitors"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43200754",
     "title": "[Atypical membranous nephropathy with markedly elevated immunoglobulin G4 levels: A case report]",
     "subtitle": "Beijing da xue xue bao. Yi xue ban = Journal of Peking University. Health sciences · 2026",
@@ -232,6 +306,51 @@
     "pinned": false
   },
   {
+    "id": "pmid-43208715",
+    "title": "TRIM8 Mutations in FSGS-NEDS: A Systematic Review and Case Report",
+    "subtitle": "Human mutation · 2026",
+    "summary": "The genetic mutation ofserves as the common genetic basis for focal segmental glomerulosclerosis and neurodevelopmental syndrome (FSGS-NEDS). The results of her renal biopsy suggested focal segmental glomerulosclerosis (FSGS), and a novel genetic mutation (NM_030912.3: c.1153G>T) in the C-terminal coding region ofwas…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208715/",
+    "tags": [
+      "glomerulosclerosis-focal-segmental",
+      "mutation",
+      "nerve-tissue-proteins",
+      "carrier-proteins"
+    ],
+    "date": "2026-12-17T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43206795",
+    "title": "Therapeutic impact of icodextrin-based peritoneal dialysis solutions: a narrative review of clinical practice and patient outcomes",
+    "subtitle": "BMC nephrology · 2026",
+    "summary": "Compared with glucose-based solutions, icodextrin provides clinically relevant benefits in long-dwell UF and volume management, particularly in patients with fluid overload and fast/high peritoneal transport. Small, randomized trials and observational analyses have also reported favorable effects on left ventricular…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206795/",
+    "tags": [
+      "icodextrin",
+      "peritoneal-dialysis",
+      "dialysis-solutions",
+      "kidney-failure-chronic"
+    ],
+    "date": "2026-12-17T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43204778",
+    "title": "Feasibility, Usability, and Acceptability of a Mindful Self-Compassion Virtual Reality Intervention for Young Adults on Dialysis in New Zealand: Single-Arm, Mixed Methods Pilot Feasibility Study",
+    "subtitle": "JMIR formative research · 2026",
+    "summary": "This small exploratory feasibility study suggests that the MSC-VR intervention may be usable and acceptable for young adults undergoing dialysis, although recruitment of this population remains a significant challenge. Given the small sample size, the findings are preliminary, and no conclusions can be drawn about…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204778/",
+    "tags": [
+      "mindfulness",
+      "renal-dialysis",
+      "virtual-reality",
+      "empathy"
+    ],
+    "date": "2026-12-17T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43204535",
     "title": "Patterns of hearing loss in patients with chronic kidney disease in Ghana: A cross-sectional study",
     "subtitle": "PloS one · 2026",
@@ -242,6 +361,94 @@
       "renal-insufficiency-chronic"
     ],
     "date": "2026-12-17T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43199059",
+    "title": "Repeated superselective angioembolisation for traumatic renal allograft injury resulting in functional recovery",
+    "subtitle": "BMJ case reports · 2026",
+    "summary": "This case demonstrates that repeated SAE can be an effective graft-preserving strategy in high-grade renal allograft trauma with vascular complications. It supports a non-operative approach in haemodynamically stable patients, despite active bleeding, and highlights the importance of early multidisciplinary management…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199059/",
+    "tags": [
+      "kidney-transplantation",
+      "embolization-therapeutic",
+      "wounds-nonpenetrating",
+      "allografts"
+    ],
+    "date": "2026-12-16T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43199058",
+    "title": "Fatal spontaneous tumour lysis syndrome in a patient with advanced poorly differentiated uterine carcinoma",
+    "subtitle": "BMJ case reports · 2026",
+    "summary": "The patient's tumour demonstrated an uncommon histology and a high tumour burden likely contributing to metabolic crisis and rapid clinical decline. Although rare, clinicians should maintain a high index of suspicion for TLS in endometrial cancer patients with metastatic disease.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199058/",
+    "tags": [
+      "tumor-lysis-syndrome",
+      "endometrial-neoplasms",
+      "uterine-neoplasms",
+      "acute-kidney-injury"
+    ],
+    "date": "2026-12-16T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43197344",
+    "title": "Granzyme B-positive immune cells and CD163-positive macrophages in immune complex-negative endocapillary proliferative glomerulonephritis: a case report",
+    "subtitle": "CEN case reports · 2026",
+    "summary": "Immunohistochemical analysis demonstrated abundant granzyme B (GzB)-positive immune cells, CD3-, CD4-, and CD8-positive T-cell infiltration, and prominent CD163-positive macrophage accumulation. These findings suggest a possible association between cytotoxic immune-cell responses, macrophage accumulation, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197344/",
+    "tags": [
+      "macrophages",
+      "granzymes",
+      "antigens-cd",
+      "antigens-differentiation-myelomonocytic"
+    ],
+    "date": "2026-12-16T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43197305",
+    "title": "Metabolite-centered multi-omics mapping of distinct molecular remodeling patterns in diabetic kidney disease",
+    "subtitle": "Metabolomics : Official journal of the Metabolomic Society · 2026",
+    "summary": "The PEP-centered PCK1/PKLR module showed the strongest overall evidence and warrants further mechanistic investigation in DKD.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197305/",
+    "tags": [
+      "diabetic-nephropathies",
+      "metabolomics"
+    ],
+    "date": "2026-12-16T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43197272",
+    "title": "The current research progress of traditional chinese medicine application in cisplatin-induced kidney injury: a narrative review",
+    "subtitle": "Molecular biology reports · 2026",
+    "summary": "Traditional Chinese Medicines (TCMs), grounded in the principles of traditional Chinese medical theory, have demonstrated efficacy in scavenging deleterious free radicals, enhancing redox homeostasis, mitigating oxidative stress, modulating systemic balance, and augmenting immune responses. In this review, we…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197272/",
+    "tags": [
+      "cisplatin",
+      "medicine-chinese-traditional",
+      "drugs-chinese-herbal",
+      "acute-kidney-injury"
+    ],
+    "date": "2026-12-16T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43197060",
+    "title": "Kangxianling decoction attenuates renal fibrosis and ferroptosis in chronic kidney disease with modulation of the p53/GPX4 axis",
+    "subtitle": "Journal of molecular histology · 2026",
+    "summary": "KXL alleviates renal fibrosis in CKD by attenuating ferroptosis via modulating the p53/GPX4 signalling pathway, providing experimental evidence for CKD therapeutic application.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197060/",
+    "tags": [
+      "ferroptosis",
+      "tumor-suppressor-protein-p53",
+      "renal-insufficiency-chronic",
+      "phospholipid-hydroperoxide-glutathione-peroxidase"
+    ],
+    "date": "2026-12-16T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -269,6 +476,21 @@
       "glomerular-filtration-rate"
     ],
     "date": "2026-12-15T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43208606",
+    "title": "A stable and reproducible interpretable machine learning framework for early prediction of sepsis-associated acute kidney injury in emergency intensive care unit patients: a single-center retrospective cohort study",
+    "subtitle": "PeerJ · 2026",
+    "summary": "Whereas most conventional models focus primarily on discriminative performance, this ML framework prioritizes stability and reproducibility. Through the combination of dual-strategy feature screening and dual validation, the XGBoost model achieved stable and reliable performance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208606/",
+    "tags": [
+      "acute-kidney-injury",
+      "sepsis",
+      "machine-learning",
+      "intensive-care-units"
+    ],
+    "date": "2026-12-14T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -849,6 +1071,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43206777",
+    "title": "Association of warfarin use with clinical outcomes in hemodialysis patients with atrial fibrillation: an observational cohort study",
+    "subtitle": "BMC nephrology · 2026",
+    "summary": "Warfarin users were further classified into two groups: warfarin users within the target INR range (1.6-<2.0) and warfarin users outside the target range (< 1.6 or ≥ 2.0). No significant differences were observed in ischemic stroke/TIA, MACE, or bleeding events among the groups.​ CONCLUSIONS: Warfarin use was…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206777/",
+    "tags": [
+      "warfarin",
+      "atrial-fibrillation",
+      "renal-dialysis",
+      "anticoagulants"
+    ],
+    "date": "2026-12-04T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43176645",
     "title": "Myostatin, Muscle Strength, Muscle Mass and Clinical Status in Male Patients with Advanced Chronic Kidney Disease: A Pilot Study",
     "subtitle": "Cells · 2026",
@@ -1172,6 +1409,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43201125",
+    "title": "Molecular HLA incompatibility and antibody-mediated-rejection: nested case-control studies from multicenter cohorts",
+    "subtitle": "Frontiers in immunology · 2026",
+    "summary": "Prior to clinical implementation, prospective validation of how the molecular incompatibility burden associates with AMR and simulations informing the feasibility of equitably allocating molecularly compatible organs are required.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201125/",
+    "tags": [
+      "graft-rejection",
+      "hla-antigens",
+      "kidney-transplantation",
+      "isoantibodies"
+    ],
+    "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43201975",
     "title": "Normothermic regional perfusion induces the expression of the protective factor NUPR1 in the kidney",
     "subtitle": "Transplant international : official journal of the European Society for Organ Transplantation · 2026",
@@ -1434,6 +1686,77 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43204227",
+    "title": "Obinutuzumab-induced remission in male patients with refractory lupus nephritis and multi-organ involvement",
+    "subtitle": "Human vaccines & immunotherapeutics · 2026",
+    "summary": "A 50-year-old man with refractory proteinuria and inflammatory arthritis despite extensive immunosuppression experienced arthritis improvement within 3 months and a reduction in proteinuria to <0.5 g/g after 6 months, sustained for 12 months. A 20-year-old man with relapsing renal and extrarenal disease, including…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204227/",
+    "tags": [
+      "antibodies-monoclonal-humanized",
+      "lupus-nephritis"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43202392",
+    "title": "Subgroup Analyses of Long Term Air Pollution Exposure and Kidney Function in Korean Adults",
+    "subtitle": "Nephrology (Carlton, Vic.) · 2026",
+    "summary": "Long-term air pollutant exposure is associated with renal function decline, with stronger effects in vulnerable subgroups, such as older men with abdominal obesity. These findings highlight the importance of targeted public health interventions for high-risk populations to mitigate the adverse effects of air pollution…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202392/",
+    "tags": [
+      "kidney",
+      "glomerular-filtration-rate",
+      "air-pollution",
+      "air-pollutants"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43196208",
+    "title": "[What lies behind the REIN variable \"behavioral disorders\" in dialysis patients?]",
+    "subtitle": "Nephrologie & therapeutique · 2026",
+    "summary": "Among older patients, care in health and social care facilities, hospitalization for cognitive disorders, bedridden or cachectic status, and ambulance use were more frequent. Although these disorders are rare, the care of patients receiving chronic dialysis who have behavioral disorders requires training for…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43196208/",
+    "tags": [
+      "renal-dialysis",
+      "mental-disorders",
+      "kidney-failure-chronic"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43195896",
+    "title": "From regulated cell death to maladaptive kidney repair: membrane failure, dead-cell clearance, and fibrotic niche formation",
+    "subtitle": "Frontiers in immunology · 2026",
+    "summary": "Death commitment, membrane permeabilization and cargo release, dead-cell clearance and inflammatory resolution, and persistent maladaptive cellular states may each influence repair. Persistent extracellular danger signals or fibroblast-activating responses after engulfment may contribute to different repair outcomes…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195896/",
+    "tags": [
+      "regulated-cell-death",
+      "kidney",
+      "cell-membrane",
+      "acute-kidney-injury"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43195857",
+    "title": "Senescence and ferroptosis coupled by immunometabolic reprogramming in diabetic kidney disease",
+    "subtitle": "Frontiers in immunology · 2026",
+    "summary": "These studies establish individual interactions; the proposed feedback circuit has not been demonstrated as a whole in diabetic kidney disease. The translational priority is to establish which cellular interactions are necessary for persistent inflammation and whether their disruption adds benefit to therapies already…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195857/",
+    "tags": [
+      "ferroptosis",
+      "diabetic-nephropathies",
+      "cellular-senescence"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4021,327 +4344,6 @@
       "obesity",
       "renal-insufficiency-chronic",
       "inflammation"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42779256",
-    "title": "The efficacy of Cordyceps sinensis preparations in improving kidney outcomes among patients with AKI during hemorrhagic fever with renal syndrome: evidence from a Chinese cohort",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Survival analysis confirmed thatpreparation therapy was associated with improved kidney outcomes (log-rank test, = 0.004). This study provides the first clinical evidence that adjunctive therapy withpreparations during HFRS-AKI is associated with improved kidney outcomes, suggesting thatpreparations represents a…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42779256/",
-    "tags": [
-      "hemorrhagic-fever-with-renal-syndrome",
-      "acute-kidney-injury",
-      "cordyceps",
-      "renal-insufficiency-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42773079",
-    "title": "Post-graduate nephrology education in China: structure, workforce gaps, regional disparities, and the emerging role of critical care nephrology",
-    "subtitle": "Renal failure · 2026",
-    "summary": "China has developed a relatively comprehensive pathway spanning undergraduate education, postgraduate programs, standardized residency training, and standardized specialty training, thereby shaping an evolving framework that aims to integrate clinical practice with scientific research. This review provides an overview…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42773079/",
-    "tags": [
-      "nephrology",
-      "critical-care",
-      "education-medical-graduate"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42768944",
-    "title": "Association between early systolic blood pressure and clinical outcomes in non-critically ill patients with sepsis-associated acute kidney injury: a retrospective cohort study",
-    "subtitle": "Annals of medicine · 2026",
-    "summary": "In non-critically ill patients with SA-AKI, early mean systolic BP ≤100 mmHg within 48 h was associated with worse one-year outcomes, driven largely by higher mortality. Early systolic BP may serve as a prognostic marker for high-risk patients.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42768944/",
-    "tags": [
-      "acute-kidney-injury",
-      "sepsis",
-      "blood-pressure"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42768893",
-    "title": "An approach to treat refractory catheter-related infections in patients undergoing peritoneal dialysis: tunnel-reconstruction operation",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Tunnel reconstruction operation may be a promising salvage option that requires prospective validation in PD patients with refractory catheter-related infections.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42768893/",
-    "tags": [
-      "peritoneal-dialysis",
-      "catheter-related-infections",
-      "catheters-indwelling",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42768892",
-    "title": "Exacerbation of renal interstitial fibrosis by the UHRF1/G9a axis through epigenetic silencing of KLF15",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Mechanistically, we revealed the pathological mechanism that the UHRF1/G9a axis is associated with the deposition of repressive histone H3 lysine 9 mono-/di-methylation (H3K9me1/me2) marks at the promoter of the anti-fibrotic gene Krüppel-like factor 15 (), as supported by chromatin immunoprecipitation-quantitative…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42768892/",
-    "tags": [
-      "kruppel-like-transcription-factors",
-      "ubiquitin-protein-ligases",
-      "ccaat-enhancer-binding-proteins",
-      "histone-lysine-n-methyltransferase"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42768298",
-    "title": "Outcomes of pediatric urgent-start peritoneal dialysis: a single-center experience from Jordan",
-    "subtitle": "Renal failure · 2026",
-    "summary": "This descriptive, single-center experience on USPD delivery, complications, and one-year outcomes. The small sample, absence of a comparator group, and heterogeneity preclude conclusions about safety, timing effects, or predictors.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42768298/",
-    "tags": [
-      "peritoneal-dialysis",
-      "acute-kidney-injury",
-      "renal-insufficiency-chronic",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42765170",
-    "title": "The hemodynamic cost of intermittent hemodialysis and systemic organ stunning",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Current evidence demonstrates how this recurrent perfusion deficit triggers systemic ischemia-reperfusion injury. By redefining dialysis adequacy to include hemodynamic stability, we highlight how therapeutic strategies optimizing physiological stability can mitigate RDSS and improve long-term outcomes.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42765170/",
-    "tags": [
-      "renal-dialysis",
-      "hemodynamics",
-      "myocardial-stunning",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42764337",
-    "title": "Serum BDNF and cognitive risk in maintenance hemodialysis: a machine learning study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "We evaluated the association between baseline serum brain-derived neurotrophic factor (BDNF) and 1-year screening-defined incident cognitive impairment and examined whether BDNF added predictive information beyond routine clinical, laboratory, and baseline cognitive variables. Lower BDNF was associated with the…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42764337/",
-    "tags": [
-      "brain-derived-neurotrophic-factor",
-      "renal-dialysis",
-      "cognitive-dysfunction",
-      "machine-learning"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42755292",
-    "title": "Association between central thyroid hormone dysregulation and chronic kidney disease in type 2 diabetes: a cross-sectional study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Utilizing multivariable logistic regression and restricted cubic splines (RCS), we found that elevated TSH levels and increased central thyroid hormone resistance (indicated by higher TFQI, TT4RI, and TSHI) were independently associated with an increased risk of CKD. In conclusion, for T2DM patients with normal…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42755292/",
-    "tags": [
-      "diabetes-mellitus-type-2",
-      "renal-insufficiency-chronic",
-      "thyrotropin",
-      "thyroid-hormones"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42736594",
-    "title": "Citrate accumulation during regional citrate anticoagulation for continuous renal replacement therapy: a narrative review",
-    "subtitle": "Renal failure · 2026",
-    "summary": "However, Citrate accumulation during RCA-CRRT represents a major clinical challenge. This review provides an overview of the mechanisms underlying citrate accumulation, its diagnostic criteria, and the primary factors contributing to citrate accumulation, including excessive citrate infusion dose, insufficient citrate…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42736594/",
-    "tags": [
-      "anticoagulants",
-      "citric-acid",
-      "continuous-renal-replacement-therapy",
-      "acute-kidney-injury"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42736589",
-    "title": "Comprehensive trends in Chronic Kidney Disease prevalence and comorbidities across eGFR and albuminuria categories: a 20-year analysis of NHANES data",
-    "subtitle": "Renal failure · 2026",
-    "summary": "The analysis highlights the uneven distribution of CKD comorbidities across KDIGO-defined eGFR and albuminuria subcategories, with G3bA2 and G4A1 patients at heightened risk. These findings underscore the importance of targeted interventions through an individualized care strategy that considers CKD risk category and…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42736589/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "albuminuria",
-      "glomerular-filtration-rate"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42736544",
-    "title": "Hemodialysis professionals' knowledge, attitudes, and practices toward venous thrombosis prevention: a multicenter survey",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Multivariate stepwise linear regression analysis showed that age, hospital type, hospital level, number of daily dialysis shifts, implementation of VTE risk assessment, awareness of VTE-related guidelines, and training frequency were significant associated factors of the total KAP score, among which the implementation…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42736544/",
-    "tags": [
-      "health-knowledge-attitudes-practice",
-      "renal-dialysis",
-      "venous-thrombosis"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42736539",
-    "title": "Cardiac surgery-associated AKI and the risk of progression to end-stage renal disease. A retrospective cohort study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "A clinically significant proportion of patients progress to ESRD during a long-term follow-up after cardiac surgery. CSA-AKI is associated with an increased risk of progressing to ESRD.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42736539/",
-    "tags": [
-      "kidney-failure-chronic",
-      "acute-kidney-injury",
-      "cardiac-surgical-procedures",
-      "postoperative-complications"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42734065",
-    "title": "Occupational heatstroke-induced acute kidney injury: a narrative review of mechanisms, biomarkers, and the timing of blood purification initiation",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Eligible sources reported human or animal data, consensus statements, or mechanistic evidence bearing on three questions: (i) how does heat injure kidneys? (ii) which biomarkers detect injury? and (iii) when blood purification should begin? We propose a provisional three-tier initiation framework anchored to myoglobin…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42734065/",
-    "tags": [
-      "acute-kidney-injury",
-      "heat-stroke",
-      "occupational-diseases",
-      "occupational-exposure"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42717832",
-    "title": "Kidney injury associated with direct oral anticoagulants: a comparative study of direct thrombin inhibitors and factor Xa inhibitors based on literature and database analysis",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Analysis of 32 detailed cases revealed distinct clinical patterns: DTI-associated injury featured higher proteinuria rates ( = 0.029), while FXaI-associated injury occurred more frequently in settings of polypharmacy ( = 0.006) and was associated with poorer renal recovery ( = 0.023). This study demonstrates distinct…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42717832/",
-    "tags": [
-      "factor-xa-inhibitors",
-      "acute-kidney-injury",
-      "antithrombins",
-      "anticoagulants"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42717829",
-    "title": "Pharmacological activation of SIRT1 alleviates sepsis-associated acute kidney injury by improving renal mitochondrial energy metabolism",
-    "subtitle": "Renal failure · 2026",
-    "summary": "LPS exposure reduced SIRT1 expression in NRK-52E cells and was accompanied by decreased cell viability, mitochondrial structural damage, oxidative stress, and impaired energy metabolism. These findings suggest that SIRT1 activation attenuates SA-AKI, at least partly by maintaining renal mitochondrial energy…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42717829/",
-    "tags": [
-      "sirtuin-1",
-      "sepsis",
-      "acute-kidney-injury",
-      "energy-metabolism"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42714219",
-    "title": "Clinical characteristics and prognosis of IgA nephropathy and comorbid diabetic kidney disease",
-    "subtitle": "Annals of medicine · 2026",
-    "summary": "IgAN + DKD exhibited lower intrarenal immune activity than IgAN and less severe diabetic glomerular injury than DKD. The KM55/IgA ratio might aid differentiation from IgAN.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42714219/",
-    "tags": [
-      "glomerulonephritis-iga",
-      "diabetic-nephropathies"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42703736",
-    "title": "Dialysis deserts in the Philippines: a national geospatial modeling study of dialysis services",
-    "subtitle": "Global health action · 2026",
-    "summary": "Geographic inequity in KF care persists in the Philippines despite a decade of PD-first policy, exposing a gap between national financing commitments and local service reach. In settings where health insurance expansion outpaces infrastructure development, spatial inequity becomes the next frontier for reform.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42703736/",
-    "tags": [
-      "health-services-accessibility",
-      "renal-dialysis",
-      "peritoneal-dialysis",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42703061",
-    "title": "Circadian reprogramming of inflammation and metabolism in chronic kidney disease",
-    "subtitle": "Renal failure · 2026",
-    "summary": "CKD profoundly remodels the renal circadian transcriptome, driving immune-inflammatory and metabolic pathways into maladaptive rhythmicity. Furthermore, dapagliflozin can partially restore the expression of renal core clock genes.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42703061/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "inflammation",
-      "circadian-rhythm",
-      "kidney"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42703057",
-    "title": "Underdocumentation of laboratory-defined acute kidney injury in internal medicine wards: a retrospective cohort study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Undocumented cases had lower admission creatinine (2.1 vs 2.9 mg/dL; < 0.001), lower maximal creatinine (2.2 vs 3.3 mg/dL; < 0.001), and more frequent malignancy (23.1% vs 7.4%; = 0.016). Approximately one quarter of serum creatinine-defined AKI cases were undocumented, particularly those with lower maximal creatinine.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42703057/",
-    "tags": [
-      "acute-kidney-injury",
-      "creatinine",
-      "documentation"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42703036",
-    "title": "Proteomic profiling of cephalic vein reveals potential biomarkers for arteriovenous fistula neointimal hyperplasia in ESRD patients",
-    "subtitle": "Renal failure · 2026",
-    "summary": "GO analysis was primarily enriched in protein binding, nucleic acid binding, enzyme binding, mRNA binding, cadherin binding, catalytic activity, and cell adhesion molecule binding. Protein-protein interaction network consisted of 86 (71.07%) DEPs, including complement VII (C7), factor IX (F9), SERPINC1,…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42703036/",
-    "tags": [
-      "kidney-failure-chronic",
-      "neointima",
-      "arteriovenous-shunt-surgical"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42702576",
-    "title": "Dynamic potassium variability (K-CV) as an independent predictor of mortality in maintenance hemodialysis",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Multivariate Cox regression, adjusted for confounders, revealed that patients in the high K-CV group had a significantly increased mortality risk compared to the low K-CV group (adjusted HR = 1.537, 95% CI: 1.026-2.302, = 0.037). These findings demonstrate that K-CV, a marker of serum potassium variability, serves as…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42702576/",
-    "tags": [
-      "renal-dialysis",
-      "potassium",
-      "kidney-failure-chronic"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

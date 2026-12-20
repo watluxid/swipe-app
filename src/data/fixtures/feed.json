@@ -219,6 +219,62 @@
     "pinned": false
   },
   {
+    "id": "pmid-43210872",
+    "title": "Podocyte-derived CCL20 drives lipid metabolic dysregulation and ferroptotic injury in lupus nephritis",
+    "subtitle": "Science advances · 2026",
+    "summary": "Podocyte-specific deletion ofprotected mice from glomerulonephritis, reduced podocyte injury, and proteinuria. These findings identify podocyte-derived CCL20 as a driver of podocyte injury and a therapeutic target in LN.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210872/",
+    "tags": [
+      "lupus-nephritis",
+      "podocytes",
+      "lipid-metabolism",
+      "chemokine-ccl20"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43210766",
+    "title": "Sepsis in hospitalized patients with chronic kidney disease: Clinical characteristics, risk factors, and mortality predictors-A single-center retrospective cohort study",
+    "subtitle": "PloS one · 2026",
+    "summary": "Sepsis affected 26.8% of hospitalized Iranian CKD patients and was associated with an approximately fivefold higher in-hospital mortality. Advanced age, diabetes, elevated lactate, and elevated procalcitonin were associated with mortality in exploratory modeling and warrant external validation in prospective…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210766/",
+    "tags": [
+      "sepsis",
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43210610",
+    "title": "Influence factors of renal recovery after acute kidney injury in patients with Stanford type A aortic dissection: A retrospective cohort study",
+    "subtitle": "Medicine · 2026",
+    "summary": "In multivariable logistic analysis, postoperative AKI stage showed a significant association renal recovery in patients with AKI after TAAD surgery (P < .05). Postoperative AKI stage was significantly associated with renal recovery in multivariable analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210610/",
+    "tags": [
+      "acute-kidney-injury",
+      "recovery-of-function",
+      "postoperative-complications",
+      "aortic-dissection"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43210598",
+    "title": "The quality and reliability of short Chinese videos about diabetic nephropathy on TikTok and Bilibili: A cross-sectional study",
+    "subtitle": "Medicine · 2026",
+    "summary": "Overall video quality was moderate (median Global Quality Scale = 3), but reliability was low (median modified DISCERN instrument = 2, Journal of the American Medical Association = 1), with no significant inter-platform differences. The lack of correlation between engagement and quality suggests users may not discern…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210598/",
+    "tags": [
+      "diabetic-nephropathies",
+      "video-recording"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43210862",
     "title": "DynaST-seq enables transcriptome-wide profiling of spatiotemporal dynamics of gene expression in tissues",
     "subtitle": "Science advances · 2026",
@@ -4288,62 +4344,6 @@
       "nomograms",
       "acute-kidney-injury",
       "postoperative-complications"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42802082",
-    "title": "Lactate in acute kidney injury: pathobiology, risk stratification, and clinical interpretation",
-    "subtitle": "Renal failure · 2026",
-    "summary": "We further evaluate clinical evidence regarding lactate in AKI risk assessment, severity evaluation, organ-support requirement, and mortality prediction, while emphasizing limitations related to confounding factors and clinical heterogeneity. Overall, this framework supports a more precise interpretation of lactate as…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42802082/",
-    "tags": [
-      "acute-kidney-injury",
-      "lactic-acid",
-      "kidney"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42786735",
-    "title": "Smoking exposure and long-term progression of IgA nephropathy: a retrospective cohort study of 9,560 patients",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Baseline current or former smoking was associated with adverse kidney outcomes among men with IgAN. Interpretation is limited by potential residual confounding and the small number of women with smoking exposure.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42786735/",
-    "tags": [
-      "glomerulonephritis-iga",
-      "smoking"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42785975",
-    "title": "Sigma-1 receptor protects against renal ischemia-reperfusion injury by enhancing mitophagy via Rac1 regulation",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Fluvoxamine treatment ameliorated renal dysfunction and reduced apoptosis, whereas Sigma1R overexpression preserved mitochondrial membrane potential and attenuated ROS accumulation in HK-2 cells subjected to hypoxia/reoxygenation. Overall, Rac1 is involved in Sigma1R-mediated mitophagy and mitochondrial protection,…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42785975/",
-    "tags": [
-      "receptors-sigma",
-      "reperfusion-injury",
-      "mitophagy",
-      "rac1-gtp-binding-protein"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42785974",
-    "title": "Association of immune-inflammatory markers with chronic kidney disease in older adults with obesity: a large-scale cross-sectional study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Among participants with obese, elevated neutrophil and lymphocyte counts were independently associated with greater odds of CKD (adjusted odds ratio [aOR] for highest tertile: 1.42, 95% confidence interval [CI] 1.07-1.90; and 1.53, 95% CI 1.16-2.01, respectively), whereas higher PLR was associated with reduced odds…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42785974/",
-    "tags": [
-      "obesity",
-      "renal-insufficiency-chronic",
-      "inflammation"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

@@ -56,6 +56,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43226616",
+    "title": "Feasibility of a Trial of Tacrolimus in Deceased Kidney Donors",
+    "subtitle": "NEJM evidence · 2027",
+    "summary": "A full-scale RCT evaluating donor administration of tacrolimus to improve recipient transplant outcomes using the design evaluated in the CINERGY pilot trial was not feasible. Insufficient time to obtain consent from intended recipients to receive organs from eligible donors was a major limiting factor. (Funded by the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226616/",
+    "tags": [
+      "tacrolimus",
+      "kidney-transplantation",
+      "immunosuppressive-agents",
+      "tissue-donors"
+    ],
+    "date": "2027-01-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43136025",
     "title": "Artemisinin attenuates ferroptosis‑associated renal tubular injury in diabetic kidney disease by modulating indoleamine 2,3‑dioxygenase 1",
     "subtitle": "International journal of molecular medicine · 2027",
@@ -219,6 +234,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43227214",
+    "title": "Real-world trajectories of eGFR and albuminuria with finerenone: A single-center cohort study",
+    "subtitle": "PloS one · 2026",
+    "summary": "In this real-world DKD cohort receiving contemporary combination therapy, finerenone was associated with sustained albuminuria reduction and stabilization of chronic eGFR decline following an initial stage-dependent hemodynamic dip. The potassium safety profile was favorable, with severe hyperkalemia rarely observed.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227214/",
+    "tags": [
+      "glomerular-filtration-rate",
+      "albuminuria",
+      "naphthyridines",
+      "diabetes-mellitus-type-2"
+    ],
+    "date": "2026-12-22T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43223848",
     "title": "Muckle-Wells syndrome complicated by pericarditis and dialysis-dependent renal failure",
     "subtitle": "BMJ case reports · 2026",
@@ -261,6 +291,20 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-19T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43230147",
+    "title": "Evaluation of Arteriovenous Fistula Patency Loss and Its Association with Age in Elderly Hemodialysis Patients Using Competing Risk Models",
+    "subtitle": "Clinical interventions in aging · 2026",
+    "summary": "The overestimation bias of the KM method primarily affects the estimation of AVF primary patency loss and becomes relevant from age 65 onward. Age itself does not independently impair cumulative patency and should not be a barrier to AVF creation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230147/",
+    "tags": [
+      "renal-dialysis",
+      "vascular-patency",
+      "arteriovenous-shunt-surgical"
+    ],
+    "date": "2026-12-18T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -622,6 +666,21 @@
       "inflammation"
     ],
     "date": "2026-12-16T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43229616",
+    "title": "Associations of Arteriovenous Fistula Self-Care, Nutritional Status, and Sleep Quality With Depressive Symptoms in Patients Receiving Maintenance Hemodialysis: A Cross-Sectional Study",
+    "subtitle": "Actas espanolas de psiquiatria · 2026",
+    "summary": "Lower AVF self-care behavior, poorer nutritional status, and poorer sleep quality were independently associated with clinically significant depressive symptoms in this MHD population. These findings support integrated assessment of self-care, nutrition, sleep, and psychological symptoms in routine dialysis care;…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229616/",
+    "tags": [
+      "nutritional-status",
+      "renal-dialysis",
+      "depression",
+      "sleep-quality"
+    ],
+    "date": "2026-12-15T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -1422,6 +1481,19 @@
     "pinned": false
   },
   {
+    "id": "pmid-43229017",
+    "title": "Pathophysiological mechanisms linking obstructive sleep apnea and chronic kidney disease",
+    "subtitle": "BMC nephrology · 2026",
+    "summary": "RAAS activation has been shown to increase renal perfusion pressure and result in renal hypoxia leading to further CKD progression. Interestingly, although treatment for OSA (i.e., continuous positive airway pressure) has been shown to improve renal hemodynamics, effectiveness in reversing definitive outcomes (e.g.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229017/",
+    "tags": [
+      "sleep-apnea-obstructive",
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-12-03T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43176401",
     "title": "Exercise Mimetic Potential of Thrombospondin-1 in Chronic Kidney Disease-Associated Cardiovascular Dysfunction",
     "subtitle": "International journal of molecular sciences · 2026",
@@ -1845,6 +1917,50 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43229581",
+    "title": "Making Repeat Kidney Transplantation Safer through Longitudinal Planning",
+    "subtitle": "Clinical transplantation · 2026",
+    "summary": "In a United States registry cohort of 39 557 recipients with graft failure, 15.3% underwent pre-emptive relisting or transplantation; this composite included 3.0% pre-emptive retransplantation and 15.1% pre-emptive relisting, with overlap. The framework emphasizes repeated candidacy assessment; individualized…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229581/",
+    "tags": [
+      "kidney-transplantation",
+      "reoperation",
+      "kidney-failure-chronic",
+      "graft-rejection"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43229531",
+    "title": "Donor-Matched Kidney Transplant Outcomes by Area-Level Social Determinants of Health",
+    "subtitle": "Clinical transplantation · 2026",
+    "summary": "KT recipients residing in more deprived areas have worse overall and allograft survival. However, KT continues to provide durable long-term survival and allograft benefits regardless of ADI.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229531/",
+    "tags": [
+      "kidney-transplantation",
+      "social-determinants-of-health",
+      "kidney-failure-chronic",
+      "graft-rejection"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43228698",
+    "title": "Prospective integrated urinary multi-omics identifies a machine learning-derived candidate signature associated with pneumonia-associated acute kidney injury",
+    "subtitle": "Clinical and translational medicine · 2026",
+    "summary": "Analysis of prospectively collected urine samples identified molecular alterations associated with subsequent PA-AKI. The seven-analyte candidate signature showed moderate discrimination in internal validation and warrants further evaluation in independent replication.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228698/",
+    "tags": [
+      "machine-learning",
+      "acute-kidney-injury",
+      "pneumonia"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4228,122 +4344,6 @@
       "iliac-vein",
       "arteriovenous-shunt-surgical",
       "renal-dialysis"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42902599",
-    "title": "Bilateral peripheral CT venography for evaluating central venous lesions in dysfunctional arteriovenous fistulas: feasibility, safety, and radiation dose in hemodialysis patients",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Bilateral peripheral CT venography demonstrated high technical feasibility, acceptable safety, and effective visualization of central venous abnormalities in hemodialysis patients with dysfunctional AVFs. Further prospective studies are needed to validate its diagnostic performance and clinical impact.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42902599/",
-    "tags": [
-      "renal-dialysis",
-      "phlebography",
-      "arteriovenous-shunt-surgical",
-      "computed-tomography-angiography"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42885316",
-    "title": "Gut microbiota in patients receiving dialysis: Mechanisms, complications and the road to personalized microbiome‑based care (Review)",
-    "subtitle": "Molecular medicine reports · 2026",
-    "summary": "These alterations compromise intestinal barrier integrity, fuel systemic inflammation through endotoxemia and NOD‑like receptor family pyrin domain containing 3 inflammasome activation and have been associated with cardiovascular disease, immune dysfunction, peritonitis, protein‑energy wasting and cognitive…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42885316/",
-    "tags": [
-      "gastrointestinal-microbiome",
-      "renal-dialysis",
-      "dysbiosis",
-      "precision-medicine"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42876263",
-    "title": "External validation and comparative performance of four risk scores for acute kidney injury in critically ill adults",
-    "subtitle": "Renal failure · 2026",
-    "summary": "In this single-center Chinese emergency ICU cohort, UCSD-Mayo showed the highest observed discrimination, but improvements were modest and were not uniform across all outcomes, metrics, or decision thresholds. These scores may support risk awareness and monitoring but should not be used as stand-alone treatment rules.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42876263/",
-    "tags": [
-      "acute-kidney-injury",
-      "critical-illness"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42876250",
-    "title": "Perceived severity and benefits show a preliminary conditional association with kidney-protective behaviors in type 2 diabetes with early kidney function decline: an exploratory health belief model analysis",
-    "subtitle": "Renal failure · 2026",
-    "summary": "This cross-sectional study examined four selected HBM constructs-perceived severity, perceived benefits, perceived barriers, and self-efficacy-both individually and through their interaction, as predictors of self-reported kidney-protective health behaviors, assessed simultaneouslyquestionnaires, among 123 adults with…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42876250/",
-    "tags": [
-      "diabetes-mellitus-type-2",
-      "health-behavior",
-      "health-belief-model",
-      "diabetic-nephropathies"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42876246",
-    "title": "Acute kidney disease after acute kidney injury: incidence, risk factors, and association with de novo chronic kidney disease",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Using electronic medical record data, we aimed to quantify the incidence of AKD among AKI survivors, identify independent risk factors, and evaluate the association between AKD andchronic kidney disease (CKD). Multivariable logistic regression revealed that advanced age, preexisting hypertension, heart failure,…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42876246/",
-    "tags": [
-      "acute-kidney-injury",
-      "renal-insufficiency-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42864269",
-    "title": "Progress on the related mechanisms of vascular calcification in autogenous arteriovenous fistula in hemodialysis patients",
-    "subtitle": "Renal failure · 2026",
-    "summary": "As the duration of dialysis increases, the risk of vascular access-related complications such as AVF stenosis, thrombosis, vascular calcification (VC), and aneurysm formation gradually rises. VC in the AVF of dialysis patients can lead to AVF failure, severely limiting its usability and increasing the risk of…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42864269/",
-    "tags": [
-      "renal-dialysis",
-      "arteriovenous-shunt-surgical",
-      "kidney-failure-chronic",
-      "vascular-calcification"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42860582",
-    "title": "Construction and validation of an identification model for frailty in maintenance hemodialysis patients using multiple machine learning algorithms: a cross-sectional study of retrospectively collected data",
-    "subtitle": "Annals of medicine · 2026",
-    "summary": "The interpretable XGBoost model effectively identified prevalent frailty in MHD patients, demonstrating strong discrimination, calibration, and clinical applicability, and may support systematic frailty screening and individualized assessment.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42860582/",
-    "tags": [
-      "renal-dialysis",
-      "frailty",
-      "machine-learning",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42851132",
-    "title": "Estimated small dense low-density lipoprotein cholesterol and incident myocardial infarction in patients undergoing dialysis: a nationwide cohort study",
-    "subtitle": "Annals of medicine · 2026",
-    "summary": "Among patients undergoing long-term dialysis, E-sdLDL-C was associated with incident myocardial infarction after multivariable adjustment, whereas no significant association was observed with ischemic stroke. These findings support the potential relevance of E-sdLDL-C for myocardial infarction risk assessment in…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42851132/",
-    "tags": [
-      "myocardial-infarction",
-      "renal-dialysis",
-      "cholesterol-ldl",
-      "kidney-failure-chronic"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

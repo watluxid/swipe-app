@@ -234,6 +234,78 @@
     "pinned": false
   },
   {
+    "id": "pmid-43232896",
+    "title": "Molecular overlap between predicted diclofenac targets and diabetic nephropathy-associated genes: An integrated network toxicology, machine learning, and molecular docking study",
+    "subtitle": "PloS one · 2026",
+    "summary": "The integration of network toxicology, transcriptomic analysis, and machine learning suggested that CASP1 (Caspase 1) and CASP8 (Caspase 8) serve as common targets between diclofenac‑associated genes and DN‑related genes. These findings suggest that diclofenac may be associated with the modulation of apoptosis and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43232896/",
+    "tags": [
+      "diclofenac",
+      "diabetic-nephropathies",
+      "machine-learning",
+      "anti-inflammatory-agents-non-steroidal"
+    ],
+    "date": "2026-12-23T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43231558",
+    "title": "Estimating Chronic Kidney Disease Prevalence in the All of Us Research Program: A Model for Generating Data to Address the Chronic Disease Epidemic",
+    "subtitle": "Preventing chronic disease · 2026",
+    "summary": "Prevalence information derived from EHR data can complement existing prevalence estimates and inform more detailed and granular monitoring of CKD prevalence.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231558/",
+    "tags": [
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-12-23T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43231327",
+    "title": "Percutaneous nephrostomy versus double-J ureteral stenting for ureteral stricture after kidney transplantation: a propensity score-weighted comparative study",
+    "subtitle": "World journal of urology · 2026",
+    "summary": "PCN provides effective drainage of post-transplant US, at the cost of a higher device- and infection-related treatment burden. Its association with better graft survival appears largely mediated by earlier and more frequent definitive ureteral reconstruction, supporting PCN as part of a management pathway leading to…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231327/",
+    "tags": [
+      "kidney-transplantation",
+      "stents",
+      "nephrostomy-percutaneous",
+      "ureteral-obstruction"
+    ],
+    "date": "2026-12-23T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43233369",
+    "title": "Net Fluid Balance and Major Adverse Kidney Events in Children and Young Adults Receiving Continuous Renal Replacement Therapy",
+    "subtitle": "Critical care explorations · 2026",
+    "summary": "Contrary to adult reports, mean NFB was not associated with MAKE90. Patient, disease, and practice heterogeneity, and unmeasured confounders may explain the lack of associations in multivariable analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233369/",
+    "tags": [
+      "continuous-renal-replacement-therapy",
+      "water-electrolyte-balance",
+      "acute-kidney-injury",
+      "renal-replacement-therapy"
+    ],
+    "date": "2026-12-22T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43233359",
+    "title": "The Impact of Initial Beta-Lactam Dose Adjustment in Critically Ill Patients With Acute Kidney Injury on Mortality: A Nationwide Registry Study in The Netherlands",
+    "subtitle": "Critical care explorations · 2026",
+    "summary": "We found no association between initial beta‑lactam dose reductions in critically ill patients with acute kidney injury and ICU and hospital mortality.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233359/",
+    "tags": [
+      "acute-kidney-injury",
+      "critical-illness",
+      "anti-bacterial-agents",
+      "beta-lactams"
+    ],
+    "date": "2026-12-22T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43227214",
     "title": "Real-world trajectories of eGFR and albuminuria with finerenone: A single-center cohort study",
     "subtitle": "PloS one · 2026",
@@ -666,6 +738,32 @@
       "inflammation"
     ],
     "date": "2026-12-16T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43235807",
+    "title": "[Non-canonical pyroptosis and renal inflammation: mechanisms and potential intervention targets]",
+    "subtitle": "Zhongguo dang dai er ke za zhi = Chinese journal of contemporary pediatrics · 2026",
+    "summary": "Existing reviews often conflate the canonical and non-canonical pyroptosis pathways and lack stratification by level of evidence, and a systematic appraisal of non-canonical pyroptosis in the field of pediatric kidney disease is still lacking. This review systematically appraises direct, indirect, and speculative…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235807/",
+    "tags": [
+      "pyroptosis",
+      "nephritis"
+    ],
+    "date": "2026-12-15T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43235806",
+    "title": "[Clinical subphenotypes of pediatric sepsis-associated acute kidney injury: from phenotyping to precision prediction]",
+    "subtitle": "Zhongguo dang dai er ke za zhi = Chinese journal of contemporary pediatrics · 2026",
+    "summary": "Traditional Kidney Disease: Improving Global Outcomes staging criteria cannot accurately reflect prognostic differences or treatment response, whereas data-driven subphenotype identification offers a new direction for precision classification. In children, latent class analysis, consensus clustering, and other…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235806/",
+    "tags": [
+      "acute-kidney-injury",
+      "sepsis"
+    ],
+    "date": "2026-12-15T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -1917,6 +2015,21 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43235488",
+    "title": "Successful Use of Daratumumab (Anti-CD38) for the Treatment of Post-Transplant Recurrent Proteinuric Diseases: A Case Series",
+    "subtitle": "Pediatric transplantation · 2026",
+    "summary": "These findings support CD38-directed therapy, such as daratumumab, as a promising treatment strategy for recurrent glomerular disease after kidney transplantation. While depletion of CD38/CD20plasma cells is likely the principal mechanism underlying its therapeutic efficacy, concomitant depletion of other…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235488/",
+    "tags": [
+      "kidney-transplantation",
+      "antibodies-monoclonal",
+      "proteinuria",
+      "postoperative-complications"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4228,122 +4341,6 @@
     "tags": [
       "renal-insufficiency-chronic",
       "acute-kidney-injury"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42951370",
-    "title": "Predicting 12- and 24-month documented CKD progression from routine laboratory data: a single-center temporal evaluation",
-    "subtitle": "Renal failure · 2026",
-    "summary": "This study is proof of concept. Small event counts, follow-up selection and uncertain incremental value limit interpretation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42951370/",
-    "tags": [
-      "renal-insufficiency-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42935188",
-    "title": "Cross-elbow stent placement for refractory arteriovenous fistula stenosis and chronic total occlusion in hemodialysis patients: a single-center retrospective cohort of 42 cases",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Primary outcomes were target lesion primary patency (TLPP), access circuit primary patency (ACPP), access circuit secondary patency, and access circuit assisted primary patency, estimated by Kaplan-Meier. Cross-elbow stenting was technically feasible and provided favorable short- to mid-term patency without…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42935188/",
-    "tags": [
-      "renal-dialysis",
-      "arteriovenous-shunt-surgical",
-      "stents",
-      "graft-occlusion-vascular"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42928114",
-    "title": "Clinical characteristics and prognosis of IgA nephropathy with predominant light chain deposition",
-    "subtitle": "Renal failure · 2026",
-    "summary": "After adjustment for sex, age, 24-hour urinary protein excretion, and baseline eGFR, a higher κ deposition ratio remained associated with a lower hazard of renal progression (HR [per 1-percentage-point increase] 0.96; 95% CI: 0.94-0.99; = 0.011). A higher κ light-chain deposition ratio was associated with a lower risk…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42928114/",
-    "tags": [
-      "glomerulonephritis-iga",
-      "immunoglobulin-kappa-chains",
-      "immunoglobulin-lambda-chains",
-      "kidney"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42928039",
-    "title": "Trends in incident hemodialysis access and mortality in China: results from China Renal Data System 2000-2024",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Over the 25-year period, initial vascular access among Chinese incident HD patients gradually shifted from CVC to AVF/AVG, reflecting ongoing and considerable improvements in vascular access practice in China. CVC use at HD initiation was associated with higher all-cause mortality compared with AVF/AVG.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42928039/",
-    "tags": [
-      "renal-dialysis",
-      "arteriovenous-shunt-surgical",
-      "kidney-failure-chronic",
-      "catheterization-central-venous"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42924612",
-    "title": "HMGN5 promotes renal tubular inflammation and pyroptosis‑associated signaling in chronic kidney disease via the IFNAR2 axis",
-    "subtitle": "International journal of molecular medicine · 2026",
-    "summary": "Conversely, silencing HMGN5 or blocking IFNAR2 signaling markedly attenuated these effects., pharmacological blockade of IFNAR2 ameliorated renal tissue damage, reduced fibrosis, restored renal function, decreased systemic cytokine levels and suppressed pyroptosis‑associated signaling in CKD‑model mice. Collectively,…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42924612/",
-    "tags": [
-      "pyroptosis",
-      "signal-transduction",
-      "renal-insufficiency-chronic",
-      "inflammation"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42924581",
-    "title": "Gut‑kidney axis in chronic kidney disease: Dysbiosis, uremic metabolites and therapeutic opportunities (Review)",
-    "subtitle": "Molecular medicine reports · 2026",
-    "summary": "In the present narrative review, current evidence on the role of intestinal dysbiosis, characterized by reduced microbial diversity, depletion of beneficial short‑chain fatty acid producers and expansion of uremic toxin‑generating bacteria, in the accumulation of nephrotoxic metabolites (such as indoxyl sulfate,…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42924581/",
-    "tags": [
-      "dysbiosis",
-      "renal-insufficiency-chronic",
-      "gastrointestinal-microbiome",
-      "uremic-toxins"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42902631",
-    "title": "Maternal kidney disease and composite kidney outcomes in the offspring",
-    "subtitle": "Renal failure · 2026",
-    "summary": "In the primary cohort, maternal kidney disease was defined as claims-based CKD meeting chronicity criteria before or during pregnancy; the maternal eGFR subcohort additionally included eGFR-defined reduced kidney function. Maternal CKD or reduced kidney function may identify dyads who warrant long-term kidney…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42902631/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "pregnancy-complications",
-      "prenatal-exposure-delayed-effects"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42902602",
-    "title": "Long-term outcome of stenting for the iliac vein stenosis with ipsilateral arterio-venous graft; a case series",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Using BMS is a safe and effective method to treat iliac vein stenosis with ipsilateral AVG.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42902602/",
-    "tags": [
-      "stents",
-      "iliac-vein",
-      "arteriovenous-shunt-surgical",
-      "renal-dialysis"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

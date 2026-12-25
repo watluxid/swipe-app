@@ -234,6 +234,20 @@
     "pinned": false
   },
   {
+    "id": "pmid-43240940",
+    "title": "Risk of developing progressive chronic kidney disease and linkage to nephrology care among patients treated with immune checkpoint inhibitors",
+    "subtitle": "Journal for immunotherapy of cancer · 2026",
+    "summary": "Progressive CKD is common in patients with cancer exposed to ICIs, and the majority of patients who develop progressive CKD do not receive ongoing nephrology care according to current guidelines.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240940/",
+    "tags": [
+      "immune-checkpoint-inhibitors",
+      "renal-insufficiency-chronic",
+      "neoplasms"
+    ],
+    "date": "2026-12-24T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43232896",
     "title": "Molecular overlap between predicted diclofenac targets and diabetic nephropathy-associated genes: An integrated network toxicology, machine learning, and molecular docking study",
     "subtitle": "PloS one · 2026",
@@ -348,6 +362,36 @@
       "kidney-failure-chronic"
     ],
     "date": "2026-12-21T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43241392",
+    "title": "[Qihuang Jianpi Zishen Granule alleviates renal injury in mice with lupus nephritis by multi-target regulation of the TLR4/NF-κB-autophagy axis]",
+    "subtitle": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University · 2026",
+    "summary": "QJZG alleviates LN in mice through multi-target mechanisms that inhibit the TLR4/NF-κB signaling pathway, enhance autophagic activity, and maintain podocyte structural homeostasis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241392/",
+    "tags": [
+      "toll-like-receptor-4",
+      "lupus-nephritis",
+      "drugs-chinese-herbal",
+      "autophagy"
+    ],
+    "date": "2026-12-20T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43239468",
+    "title": "Beyond Dialysis: Challenges in Uremic Toxin Clearance, Emerging Physiological Solutions and the Potential Role of AI",
+    "subtitle": "Toxins · 2026",
+    "summary": "We discuss artificial intelligence (AI) applications that have been tested (prediction of CKD progression, dialysis dose, inadequate dialysis and intradialytic events and the computational design of membranes and adsorbents) and those that remain prospective (toxin profiling, prediction of toxin accumulation and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239468/",
+    "tags": [
+      "uremic-toxins",
+      "artificial-intelligence",
+      "renal-dialysis",
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-12-19T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -534,6 +578,36 @@
       "immunoglobulin-g"
     ],
     "date": "2026-12-18T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43239466",
+    "title": "Serum Phosphorus Under Modification in Dialysate Bicarbonate Concentration in Hemodialysis Patients: A Preliminary Study",
+    "subtitle": "Toxins · 2026",
+    "summary": "Bicarbonate profiling did not significantly change the end-HD/mid-HD phosphorus ratio or full-cohort normalized concentration profiles. The subgroup AUC finding is exploratory and requires confirmation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239466/",
+    "tags": [
+      "phosphorus",
+      "renal-dialysis",
+      "bicarbonates",
+      "dialysis-solutions"
+    ],
+    "date": "2026-12-17T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43239465",
+    "title": "Xinhui Chenpi Fermented Concentrate Attenuates Aristolochic Acid-Induced Acute Kidney Injury and Alters Renal Functional Responses to Iptacopan in Mice",
+    "subtitle": "Toxins · 2026",
+    "summary": "Without CFC, iptacopan worsened renal dysfunction and tubular injury in the cortex and inner medulla; with CFC-H, it improved renal function and reduced tubular injury in all four regions. These findings indicate that CFC attenuates AA-induced kidney injury and that renal responses to iptacopan differ according to CFC…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239465/",
+    "tags": [
+      "aristolochic-acids",
+      "acute-kidney-injury",
+      "kidney",
+      "drugs-chinese-herbal"
+    ],
+    "date": "2026-12-17T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -738,6 +812,21 @@
       "inflammation"
     ],
     "date": "2026-12-16T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43239455",
+    "title": "Contemporary and Novel Approaches to the Removal of Uremic Toxins",
+    "subtitle": "Toxins · 2026",
+    "summary": "More recently, improved identification of a wide spectrum of large middle molecules has highlighted their central role in the pathophysiology of uremic syndrome. The development of innovative approaches, including online hemodiafiltration (OL-HDF) with high convection volumes and the use of medium cut-off or super…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239455/",
+    "tags": [
+      "uremic-toxins",
+      "renal-dialysis",
+      "uremia",
+      "kidney-failure-chronic"
+    ],
+    "date": "2026-12-15T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -1023,6 +1112,20 @@
       "polycystic-kidney-autosomal-dominant"
     ],
     "date": "2026-12-11T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43238159",
+    "title": "Immunometabolic Reprogramming in the Renal Tubulointerstitium During the Transition from Acute Kidney Injury to Chronic Kidney Disease",
+    "subtitle": "Cells · 2026",
+    "summary": "Tubulointerstitial remodeling after acute kidney injury (AKI) can contribute to chronic kidney disease (CKD), even when kidney function appears to recover. Mitochondrial dysfunction and impaired fatty acid oxidation in tubular epithelial cells occur alongside endothelial dysfunction, altered immune cell states, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238159/",
+    "tags": [
+      "acute-kidney-injury",
+      "renal-insufficiency-chronic",
+      "kidney-tubules"
+    ],
+    "date": "2026-12-10T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -2015,6 +2118,21 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43237654",
+    "title": "Implementation of an Electronic Drug-Dosing Decision Support Kidney Tool for Pharmacists: An Evaluation Using the Reach, Effectiveness, Adoption, Implementation, and Maintenance Framework",
+    "subtitle": "Kidney360 · 2026",
+    "summary": "eDoseCKD demonstrated good reach, effectiveness, adoption, implementation fidelity, and short-term maintenance across pharmacies. It enabled identification of kidney-based medication deprescribing opportunities with minimal adverse effects and highlighted barriers and facilitators, supporting feasibility and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237654/",
+    "tags": [
+      "pharmacists",
+      "renal-insufficiency-chronic",
+      "decision-support-systems-clinical",
+      "community-pharmacy-services"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4225,122 +4343,6 @@
     "tags": [
       "renal-insufficiency-chronic",
       "ubiquitin-thiolesterase"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42974671",
-    "title": "Risk factors for cognitive impairment in patients undergoing hemodialysis: an umbrella review and meta-analysis",
-    "subtitle": "Renal failure · 2026",
-    "summary": "For cognitive impairment, older age, female sex, diabetes, cerebrovascular disease, multiple comorbidities, impaired physical performance, lower hemoglobin levels, and inflammatory markers were associated with increased risk, whereas higher educational attainment was associated with reduced risk (OR = 0.21, 95% CI:…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42974671/",
-    "tags": [
-      "renal-dialysis",
-      "cognitive-dysfunction",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42971541",
-    "title": "Global burden of chronic kidney disease attributable to hypertension due to high body mass index: projections to 2050",
-    "subtitle": "Renal failure · 2026",
-    "summary": "ASMR increased from 1.09 to 2.19 per 100,000 (EAPC, 4.22%), and ASDR increased from 26.04 to 50.11 per 100,000 (EAPC, 3.63%). Central Sub-Saharan Africa had the highest ASMR (7.66 per 100,000), whereas High-income North America had the fastest increase in ASMR (EAPC, 5.63%).",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42971541/",
-    "tags": [
-      "body-mass-index",
-      "hypertension",
-      "renal-insufficiency-chronic",
-      "obesity"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42971263",
-    "title": "Association between pancreatic ectopic fat deposition and QCT-assessed bone mass status in patients with chronic kidney disease: a cross-sectional study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "A higher mean pancreatic fat fraction was associated with more severe bone mass categories in patients with CKD after adjustment for the measured covariates. QCT-based pancreatic fat assessment may provide additional information on metabolic features associated with bone mass abnormalities in CKD.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42971263/",
-    "tags": [
-      "bone-density",
-      "renal-insufficiency-chronic",
-      "osteoporosis",
-      "pancreas"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42960546",
-    "title": "Artificial intelligence and continuous renal replacement therapy",
-    "subtitle": "Renal failure · 2026",
-    "summary": "However, in current clinical practice, several factors, including individual patient differences, dynamic treatment needs, and the rational allocation of medical resources, pose challenges to CRRT implementation. In this article, we discuss the current evidence and potential applications of AI in CRRT, as well as the…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42960546/",
-    "tags": [
-      "artificial-intelligence",
-      "acute-kidney-injury",
-      "continuous-renal-replacement-therapy",
-      "renal-replacement-therapy"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42960545",
-    "title": "Comparison of an AI-enabled single-lead ECG monitor and point-of-care testing for detecting intradialytic hypokalemia",
-    "subtitle": "Renal failure · 2026",
-    "summary": "The AI-enabled ECG model demonstrates preliminary screening potential for hypokalemia alongside reliable non-hypokalemic tracking. Although POC testing remains the superior modality for point-in-time analytical precision, AI-enabled ECG offers a noninvasive approach for intradialytic trend monitoring.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42960545/",
-    "tags": [
-      "hypokalemia",
-      "electrocardiography",
-      "renal-dialysis",
-      "point-of-care-testing"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42960465",
-    "title": "Association of non-methane volatile organic compound emission burden with chronic kidney disease: integrated epidemiological, transcriptomic and in vitro analyses",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Province-level NMVOC emission burden was associated with CKD. The findings nominate proximal-tubule SLC9A3/SPP1-integrin signaling as a candidate link between NMVOC emission burden and fibroblast activation, warranting validation through individual-level exposure assessment and targeted perturbation studies.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42960465/",
-    "tags": [
-      "volatile-organic-compounds",
-      "renal-insufficiency-chronic",
-      "environmental-exposure"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42958963",
-    "title": "In-Hospital Outcomes and Mortality After Revascularization for Chronic Mesenteric Ischemia by Maintenance Dialysis Status: A National Inpatient Sample Analysis, 2006-2020",
-    "subtitle": "Journal of investigative surgery : the official journal of the Academy of Surgical Research · 2026",
-    "summary": "Maintenance dialysis was associated with higher adjusted odds of in-hospital mortality (aOR 1.96), non-routine discharge (aOR 1.46), prolonged hospitalization (aOR 1.41), transfusion (aOR 1.43), sepsis (aOR 1.88), pneumonia (aOR 1.69), multiorgan failure or shock (aOR 1.80), and venous thromboembolism (aOR 2.06).…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42958963/",
-    "tags": [
-      "mesenteric-ischemia",
-      "renal-dialysis",
-      "postoperative-complications",
-      "endovascular-procedures"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42954720",
-    "title": "Acute‑on‑chronic kidney disease (AoCKD): a critical appraisal and call for action to define boundaries and optimize management",
-    "subtitle": "Renal failure · 2026",
-    "summary": "We report marked heterogeneity in definitions describing acute deterioration in CKD, with terms including AoCKD, AKI‑on‑CKD, acute pre‑existing kidney dysfunction, and cROCK‑based definitions. Creatinine‑based definitions show reduced prognostic accuracy in CKD populations, whereas cystatin‑C-based eGFR demonstrates…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42954720/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "acute-kidney-injury"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

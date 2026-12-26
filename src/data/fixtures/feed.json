@@ -2121,6 +2121,35 @@
     "pinned": false
   },
   {
+    "id": "pmid-43242262",
+    "title": "Optical Coherence Tomography in Kidney Transplantation: Current Role and Future Potential",
+    "subtitle": "Clinical transplantation · 2026",
+    "summary": "Current evaluation tools like the Kidney Donor Profile Index (KDPI) and histopathological analyses are incomplete and flawed predictors of allograft function, particularly for high-risk or more marginal kidneys. This review summarizes the clinical applications of OCT in kidney transplantation, highlighting its…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242262/",
+    "tags": [
+      "kidney-transplantation",
+      "tomography-optical-coherence",
+      "graft-rejection"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43242260",
+    "title": "Five-Year Graft Survival of DCD Versus DBD Kidneys in Polycystic Kidney Disease: A Propensity Score-Weighted National Analysis in the KAS era",
+    "subtitle": "Clinical transplantation · 2026",
+    "summary": "In the contemporary KAS era, five-year death-censored graft survival did not differ significantly between DCD and DBD kidneys among PCKD recipients on dialysis, although the confidence interval included a clinically meaningful increase in graft failure hazard with DCD kidneys. DCD kidneys carried a substantially…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242260/",
+    "tags": [
+      "graft-survival",
+      "polycystic-kidney-diseases",
+      "kidney-transplantation",
+      "tissue-and-organ-procurement"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43237654",
     "title": "Implementation of an Electronic Drug-Dosing Decision Support Kidney Tool for Pharmacists: An Evaluation Using the Reach, Effectiveness, Adoption, Implementation, and Maintenance Framework",
     "subtitle": "Kidney360 · 2026",
@@ -4315,34 +4344,6 @@
       "macrophages",
       "kidney-transplantation",
       "t-lymphocytes"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42978527",
-    "title": "Prognostic nutritional index is associated with clinical and histopathological severity in IgA nephropathy",
-    "subtitle": "Renal failure · 2026",
-    "summary": "PNI was associated with proteinuria and histological severity in IgAN and may provide additional prognostic information for long-term kidney outcomes beyond proteinuria alone, particularly in patients with non-nephrotic-range proteinuria.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42978527/",
-    "tags": [
-      "glomerulonephritis-iga",
-      "nutrition-assessment",
-      "kidney",
-      "nutritional-status"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42978514",
-    "title": "Urinary ubiquitin-specific protease 2 (USP2) as a diagnostic biomarker for chronic kidney disease: an integrated multi-omics and network analysis",
-    "subtitle": "Renal failure · 2026",
-    "summary": "FDR-adjusted multi-omics analyses identified urinary and serum metabolite modules and plasma protein modules associated with USP2 and CKD. Mediation analysis suggested that selected urinary and serum metabolites may link USP2-related molecular alterations with CKD.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42978514/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "ubiquitin-thiolesterase"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

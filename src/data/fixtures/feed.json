@@ -1,5 +1,20 @@
 [
   {
+    "id": "pmid-43243360",
+    "title": "Dual-functional fluorescent probe for simultaneous imaging of superoxide anion and viscosity in acute kidney injury",
+    "subtitle": "Analytica chimica acta · 2027",
+    "summary": "RAC enabled the successful monitoring of changes in both Olevels and viscosity in cisplatin-induced HEK293T cells and ex vivo kidney tissues from AKI mice. These results demonstrate that RAC is a promising tool for AKI imaging and mechanistic studies by correlating oxidative stress with biophysical microenvironmental…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243360/",
+    "tags": [
+      "superoxides",
+      "acute-kidney-injury",
+      "fluorescent-dyes",
+      "optical-imaging"
+    ],
+    "date": "2027-02-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43170159",
     "title": "Mechanobiology in diabetic kidney disease: Emerging mechanisms and therapeutic implications (Review)",
     "subtitle": "International journal of molecular medicine · 2027",
@@ -231,6 +246,21 @@
       "kidney"
     ],
     "date": "2026-12-30T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43243308",
+    "title": "What are the quality, engagement and misinformation characteristics of IgA nephropathy-related short videos on Chinese social media (Bilibili, Kwai and Douyin)? A cross-sectional content analysis",
+    "subtitle": "BMJ open · 2026",
+    "summary": "Educational-quality measures and observed interaction counts were not consistently aligned across platforms and uploader categories. While platforms like Douyin offer high observed interaction counts, they often lack actionability.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243308/",
+    "tags": [
+      "social-media",
+      "glomerulonephritis-iga",
+      "communication",
+      "video-recording"
+    ],
+    "date": "2026-12-26T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4314,36 +4344,6 @@
       "quality-of-life",
       "renal-dialysis",
       "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42978535",
-    "title": "Effect of Kunxian capsule, a novel Tripterygium wilfordii preparation, on reducing proteinuria and slowing renal function decline in diabetic kidney disease: a 48-week randomized controlled trial",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Adding Kunxian capsule to standard therapy with irbesartan improved the proteinuria remission rate and attenuated renal function decline in patients with DKD, supporting its potential as a promising adjunctive therapy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42978535/",
-    "tags": [
-      "proteinuria",
-      "irbesartan",
-      "diabetic-nephropathies",
-      "tripterygium"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42978529",
-    "title": "Macrophages in T cell-mediated rejection of renal allografts: pathological mechanisms and CAR-macrophage immunotherapy",
-    "subtitle": "Renal failure · 2026",
-    "summary": "This review synthesizes their multifaceted pathological roles: antigen presentation and T cell activation during early rejection, pro-inflammatory polarization driving parenchymal injury, chemokine-mediated recruitment that sustains immune infiltration, and macrophage-to-myofibroblast transition (MMT) underlying…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42978529/",
-    "tags": [
-      "graft-rejection",
-      "macrophages",
-      "kidney-transplantation",
-      "t-lymphocytes"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

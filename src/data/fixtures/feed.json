@@ -395,6 +395,35 @@
     "pinned": false
   },
   {
+    "id": "pmid-43244255",
+    "title": "[Analysis of the association between diabetic nephropathy and the risk of liver fibrosis in patients with type 2 diabetes mellitus]",
+    "subtitle": "Zhonghua gan zang bing za zhi = Zhonghua ganzangbing zazhi = Chinese journal of hepatology · 2026",
+    "summary": "The risk of liver fibrosis was higher in patients with DN than in those without DN (a=1.41, 95%: 1.07-1.87,=0.016) in the fully adjusted model.Compared with the group having UACR<30 mg/g, the group with 30 mg/g≤UACR<300 mg/g showed an increased risk of liver fibrosis (a=1.41, 95%: 1.03-1.94,=0.031). Higher UACR levels…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244255/",
+    "tags": [
+      "diabetes-mellitus-type-2",
+      "liver-cirrhosis",
+      "diabetic-nephropathies"
+    ],
+    "date": "2026-12-20T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43244250",
+    "title": "[Efficacy and safety of coblopasvir combined with sofosbuvir in patients with chronic hepatitis C virus infection and renal impairment: a multicenter bidirectional cohort study]",
+    "subtitle": "Zhonghua gan zang bing za zhi = Zhonghua ganzangbing zazhi = Chinese journal of hepatology · 2026",
+    "summary": "Alanine aminotransferase and aspartate aminotransferase levels decreased from baseline after treatment (<0.05), FIB-4 and APRI scores improved, and eGFR showed no significant change. No serious adverse events or treatment discontinuations due to adverse reactions were reported.Danoprevir combined with sofosbuvir…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244250/",
+    "tags": [
+      "hepatitis-c-chronic",
+      "antiviral-agents",
+      "sofosbuvir",
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-12-20T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43241392",
     "title": "[Qihuang Jianpi Zishen Granule alleviates renal injury in mice with lupus nephritis by multi-target regulation of the TLR4/NF-κB-autophagy axis]",
     "subtitle": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University · 2026",
@@ -2148,6 +2177,34 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43244350",
+    "title": "Identification of the Col4a3(-/-) Mouse as a Model of Chronic Kidney Disease-Associated Cachexia",
+    "subtitle": "Journal of cachexia, sarcopenia and muscle · 2026",
+    "summary": "Our data highlight the potential of using the Col4a3mouse model of CKD for the future study of renal cachexia, offering a more robust alternative to classically used models of partial nephrectomy or adenine-rich diet.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244350/",
+    "tags": [
+      "cachexia",
+      "collagen-type-iv",
+      "renal-insufficiency-chronic"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43244107",
+    "title": "Updated Malaysian Association of Clinical Biochemists Chronic Kidney Disease (MACB CKD) Task Force Recommendations: Incorporating cystatin C into kidney function assessment",
+    "subtitle": "The Malaysian journal of pathology · 2026",
+    "summary": "Cystatin C testing should be considered when creatinine-based estimates may be unreliable or greater accuracy is needed for a clinical decision; when measured, the combined estimate is generally preferred for GFR categorisation. Routine reporting of the four-variable Kidney Failure Risk Equation (KFRE) is recommended…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244107/",
+    "tags": [
+      "cystatin-c",
+      "renal-insufficiency-chronic",
+      "kidney-function-tests"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4287,63 +4344,6 @@
       "sarcopenia",
       "adiposity",
       "sleep-wake-disorders"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42989738",
-    "title": "Hospitalization outcomes following planned versus unplanned dialysis initiation: a comparative study of hemodialysis and peritoneal dialysis modalities",
-    "subtitle": "Renal failure · 2026",
-    "summary": "PD was associated with shorter hospitalization than HD in both planned (1 [1-3] versus 9.5 [7-18.3] days, < 0.001) and unplanned (12 [1-34.5] versus 17 [10-30] days, = 0.007) settings. Our findings suggest that planned dialysis initiation may reduce both hospitalization duration and total admissions during the…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42989738/",
-    "tags": [
-      "peritoneal-dialysis",
-      "kidney-failure-chronic",
-      "renal-dialysis",
-      "hospitalization"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42982591",
-    "title": "Lipid phenotypes and diabetic kidney disease: a cluster-based study integrating traditional and nontraditional lipid parameters",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Integrating traditional and nontraditional lipid measures may help identify clinically relevant lipid phenotypes associated with DKD and support more targeted renal assessment in T2DM patients.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42982591/",
-    "tags": [
-      "diabetic-nephropathies",
-      "diabetes-mellitus-type-2",
-      "lipids"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42982554",
-    "title": "Association between triglyceride-glucose index and treatment response in primary membranous nephropathy: a retrospective cohort study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Baseline TyG was not independently associated with 12-month remission in PMN and provided minimal incremental predictive value. However, a moderate association cannot be excluded given the confidence interval.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42982554/",
-    "tags": [
-      "glomerulonephritis-membranous",
-      "triglycerides",
-      "blood-glucose"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-42978550",
-    "title": "Health-related quality of life and its domains as independent predictors of all-cause mortality in maintenance hemodialysis: a prospective multicenter cohort study",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Higher HRQoL independently predicted better survival in maintenance hemodialysis patients, with physical functioning providing the greatest incremental prognostic value.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42978550/",
-    "tags": [
-      "quality-of-life",
-      "renal-dialysis",
-      "kidney-failure-chronic"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

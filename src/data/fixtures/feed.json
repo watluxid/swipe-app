@@ -249,6 +249,34 @@
     "pinned": false
   },
   {
+    "id": "pmid-43257835",
+    "title": "Acute kidney injury among children with severe malaria at St. Francis Hospital Nsambya in Kampala City, Uganda: A retrospective study",
+    "subtitle": "PloS one · 2026",
+    "summary": "This study found a high prevalence of AKI in children with severe malaria with younger children below 5 years most at risk. Routine early screening and close monitoring of renal function is recommended for all severe malaria cases in hyperendemic areas.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257835/",
+    "tags": [
+      "acute-kidney-injury",
+      "malaria"
+    ],
+    "date": "2026-12-30T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43257010",
+    "title": "Contrast-Enhanced Ultrasound for Evaluating the Number, Course, and Arterial Complications of Renal Allograft Arteries",
+    "subtitle": "Ultrasound quarterly · 2026",
+    "summary": "CEUS detected 6 focal infarctions versus 3 with DUS. CEUS may complement DUS in assessing renal allograft arterial anatomy and focal perfusion abnormalities in selected patients with suspected vascular complications.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257010/",
+    "tags": [
+      "kidney-transplantation",
+      "contrast-media",
+      "renal-artery",
+      "postoperative-complications"
+    ],
+    "date": "2026-12-30T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-42978043",
     "title": "Exploratory serum renal biomarker and eGFR responses to high-protein diets during resistance versus concurrent training in resistance-trained men",
     "subtitle": "Journal of the International Society of Sports Nutrition · 2026",
@@ -304,6 +332,20 @@
       "waiting-lists"
     ],
     "date": "2026-12-29T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43256828",
+    "title": "Epidemiology and Disparities in Kidney Replacement Therapy Among Children and Young Adults: A Nationwide Cohort Study in Korea",
+    "subtitle": "Journal of Korean medical science · 2026",
+    "summary": "Although PD remained the predominant initial modality, substantial disparities in access to KT-the treatment associated with optimal survival-were evident across age groups, socioeconomic strata, and geographic regions.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256828/",
+    "tags": [
+      "renal-replacement-therapy",
+      "kidney-failure-chronic",
+      "healthcare-disparities"
+    ],
+    "date": "2026-12-28T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -423,6 +465,20 @@
     "pinned": false
   },
   {
+    "id": "pmid-43255991",
+    "title": "The European Society for Organ Transplantation (ESOT) expert consensus recommendations on immunosuppression management after kidney transplantation",
+    "subtitle": "Transplant international : official journal of the European Society for Organ Transplantation · 2026",
+    "summary": "The available literature was reviewed for each clinical question, and recommendations were formulated through expert consensus, informed by assessment of the certainty of the available evidence and determination of the strength of recommendations. By addressing key clinical questions and incorporating the best…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255991/",
+    "tags": [
+      "kidney-transplantation",
+      "immunosuppression-therapy",
+      "immunosuppressive-agents"
+    ],
+    "date": "2026-12-23T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43232896",
     "title": "Molecular overlap between predicted diclofenac targets and diabetic nephropathy-associated genes: An integrated network toxicology, machine learning, and molecular docking study",
     "subtitle": "PloS one · 2026",
@@ -462,6 +518,21 @@
       "ureteral-obstruction"
     ],
     "date": "2026-12-23T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43257199",
+    "title": "Nutrition Intake and Compliance with Dietary Guidelines Among Israeli Hemodialysis Patients, Compared by Ethnicity: A Cross-Sectional Study",
+    "subtitle": "Journal of visualized experiments : JoVE · 2026",
+    "summary": "Analyses include logistic regression models for energy intake (per kg ideal body weight) and malnutrition risk. Ethnicity-related differences in dietary intake and adherence to energy guidelines were observed, but no differences in malnutrition risk were found.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257199/",
+    "tags": [
+      "renal-dialysis",
+      "patient-compliance",
+      "nutrition-policy",
+      "diet"
+    ],
+    "date": "2026-12-22T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -1019,6 +1090,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43257368",
+    "title": "Integrated Transcriptomic and Experimental Analysis Identifies Apoptosis- and Autophagy-Related Biomarkers in Diabetic Nephropathy",
+    "subtitle": "Journal of visualized experiments : JoVE · 2026",
+    "summary": "GSE30528 was the discovery cohort, whereas GSE96804 contributed to feature selection and internal performance assessment and therefore was not an independent validation cohort. Docking against the 6KI0 maltose-binding protein-ASC CARD fusion yielded scores of -6.1 and -6.4 kcal/mol for gallic acid and menthol; the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257368/",
+    "tags": [
+      "diabetic-nephropathies",
+      "autophagy",
+      "apoptosis",
+      "gene-expression-profiling"
+    ],
+    "date": "2026-12-15T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43255554",
     "title": "Efficacy and safety of triple therapy with RAS inhibitors, SGLT2 inhibitors, and finerenone in chronic kidney disease and type 2 diabetes mellitus: a systematic review and meta-analysis",
     "subtitle": "Frontiers in endocrinology · 2026",
@@ -1249,6 +1335,34 @@
       "nephritis-interstitial"
     ],
     "date": "2026-12-12T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43257228",
+    "title": "Effectiveness of Digital Health Interventions in Diabetic Nephropathy: A Systematic Review and Meta-analysis with Public Health Implications",
+    "subtitle": "Journal of visualized experiments : JoVE · 2026",
+    "summary": "Risk of bias was evaluated using study-design-specific assessment tools, and the certainty of evidence was assessed using established grading criteria. To improve modifiable risk factors and care processes in DN, DHIs may have a positive impact, while long-term trials with kidney endpoints and externally validated AI…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257228/",
+    "tags": [
+      "digital-health",
+      "diabetic-nephropathies"
+    ],
+    "date": "2026-12-11T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43257197",
+    "title": "Combined Dynamic Assessment of Neutrophil-to-Lymphocyte Ratio and Serum Albumin for Monitoring Clinical Progression in Hemodialysis Patients",
+    "subtitle": "Journal of visualized experiments : JoVE · 2026",
+    "summary": "Multivariate logistic regression confirmed elevated NLR and reduced ALB at 12 months as independent risk factors for progression (all p &#60; 0.001). ROC analysis revealed that 12 months combined NLR and ALB monitoring yielded the highest predictive value (area under the curve [AUC] = 0.884, 95% CI: 0.814&#8211;0.953;…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257197/",
+    "tags": [
+      "renal-dialysis",
+      "neutrophils",
+      "lymphocytes",
+      "serum-albumin"
+    ],
+    "date": "2026-12-11T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -1711,6 +1825,19 @@
       "neutrophils"
     ],
     "date": "2026-12-09T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43257377",
+    "title": "Association of Nursing-Related Modifiable Factors with Intradialytic Hypotension and Clinical Outcomes: A Retrospective Cohort Study",
+    "subtitle": "Journal of visualized experiments : JoVE · 2026",
+    "summary": "Multivariate Logistic regression identified elevated ultrafiltration rate, ultrafiltration/dry weight ratio &#62;5%, dry&#8209;weight assessment interval&#62;1month, and blood&#8209;pressure monitoring interval&#62;60min as independent IDH risk factors. Cox regression showed ultrafiltration/dry weight ratio&#62;5%,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257377/",
+    "tags": [
+      "hypotension",
+      "renal-dialysis"
+    ],
+    "date": "2026-12-08T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -2602,6 +2729,64 @@
       "acute-kidney-injury"
     ],
     "date": "2026-12-02T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43257383",
+    "title": "A Disease Module-Based Network Pharmacology Protocol for Functional Subgroup Analysis of Didan Decoction in IgA Vasculitis Nephritis",
+    "subtitle": "Journal of visualized experiments : JoVE · 2026",
+    "summary": "This workflow enables systematic characterization of shared and subgroup-specific molecular associations while preserving the predefined functional organization of complex TCM formulas. This protocol offers a reproducible analytical framework that can be extended to other complex TCM formulas with well-defined…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257383/",
+    "tags": [
+      "drugs-chinese-herbal",
+      "network-pharmacology",
+      "glomerulonephritis-iga",
+      "iga-vasculitis"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43257316",
+    "title": "Week-2 Brachial Artery Flow and 3-Month Maturation of Hemodialysis Arteriovenous Fistulas Created Using a Modified No-Touch Technique",
+    "subtitle": "Journal of visualized experiments : JoVE · 2026",
+    "summary": "Brachial artery flow showed a slightly higher numerical AUC than venous diameter (0.95 vs. 0.93), and a threshold of 612 mL/min at two weeks classified about nine in ten fistulas correctly. These findings suggest that week-2 Doppler assessment may help identify fistulas at risk of nonmaturation, although the proposed…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257316/",
+    "tags": [
+      "renal-dialysis",
+      "arteriovenous-shunt-surgical",
+      "brachial-artery"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43257083",
+    "title": "Targeting the gut-kidney axis: Tangnaikang alleviates early diabetic kidney disease microbiota-associated anti-inflammatory mechanisms",
+    "subtitle": "Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan · 2026",
+    "summary": "TNK alleviated phenotypes within an early metabolic DKD time window in db/db mice. The renal benefits were associated with gut microbiota remodeling, increased renal SCFA availability, and suppression of inflammatory JAK/STAT signaling.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257083/",
+    "tags": [
+      "diabetic-nephropathies",
+      "kidney",
+      "drugs-chinese-herbal",
+      "gastrointestinal-microbiome"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
+    "pinned": false
+  },
+  {
+    "id": "pmid-43257078",
+    "title": "Exploring the effectiveness and pharmacological mechanism of Fangji Huangqi decoction for chronic glomerulonephritis: a Meta-analysis and transcriptome sequencing study",
+    "subtitle": "Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan · 2026",
+    "summary": "FHD exerts a significant nephroprotective effect on CGN by alleviating inflammation, improving renal function, and regulating immune- and metabolism-related signaling pathways. The therapeutic effect of FHD may involve the coordinated regulation of the AMPK signaling pathway with multiple immune-related targets…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257078/",
+    "tags": [
+      "drugs-chinese-herbal",
+      "glomerulonephritis",
+      "transcriptome"
+    ],
+    "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
   },
   {
@@ -4157,194 +4342,6 @@
       "chondrosarcoma",
       "postoperative-complications",
       "bone-neoplasms"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43117843",
-    "title": "Contemporary Diagnostics for Predicting and Monitoring Kidney Allograft Rejection-A Targeted Literature Review",
-    "subtitle": "Clinical transplantation · 2026",
-    "summary": "Contemporary diagnostics show promise for improving risk stratification and monitoring in kidney transplantation. Prospective multicenter validation, standardized cutoffs, and demonstration of clinical utility are essential to guide integration into practice.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43117843/",
-    "tags": [
-      "kidney-transplantation",
-      "graft-rejection",
-      "biomarkers"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43117557",
-    "title": "QKidney® risk assessment by community pharmacists: How well does it agree with general practitioner health summary data?",
-    "subtitle": "International journal of clinical pharmacy · 2026",
-    "summary": "The high level of agreement between QKidney risk classification conducted by community pharmacists and those calculated from GP health summaries supports the potential role of community pharmacists in identifying individuals at risk of developing CKD and referring them to GPs for further assessment.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43117557/",
-    "tags": [
-      "pharmacists",
-      "community-pharmacy-services",
-      "renal-insufficiency-chronic",
-      "general-practitioners"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43117358",
-    "title": "Post-pandemic acute post-streptococcal glomerulonephritis is associated with a more severe clinical phenotype",
-    "subtitle": "European journal of pediatrics · 2026",
-    "summary": "The post-COVID-19 resurgence of pediatric APSGN was accompanied by a shift toward a more severe clinical phenotype. Nephrotic-range proteinuria identifies children at particularly high risk of AKI and may represent an easily available marker to guide closer monitoring during the acute phase.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43117358/",
-    "tags": [
-      "glomerulonephritis",
-      "streptococcal-infections",
-      "covid-19"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43116904",
-    "title": "Associated Factors and Prediction Models for Frailty in Maintenance Hemodialysis Patients: A Systematic Review and Meta-Analysis",
-    "subtitle": "Geriatrics & gerontology international · 2026",
-    "summary": "Frailty in MHD patients is associated with multidimensional biological and psychosocial factors. While current prediction models show promising reported discrimination, substantial heterogeneity and limited external validation constrain their clinical utility, and the translation of observational evidence into…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43116904/",
-    "tags": [
-      "renal-dialysis",
-      "frailty",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43115070",
-    "title": "Global Burden and Projections of Chronic Kidney Disease in Adults Aged 65 Years and Older, 1990-2030",
-    "subtitle": "Nephrology (Carlton, Vic.) · 2026",
-    "summary": "Chronic kidney disease burden among adults aged 65 years or older is increasing and remains unevenly distributed across sexes and levels of socioeconomic development. Prevention, early detection and equitable kidney care should be integrated into healthy-ageing strategies.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43115070/",
-    "tags": [
-      "renal-insufficiency-chronic",
-      "global-burden-of-disease"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43115069",
-    "title": "Development of a Shared Care Framework for Multidisciplinary Peritoneal Dialysis Care",
-    "subtitle": "Scandinavian journal of caring sciences · 2026",
-    "summary": "This study developed a preliminary, provider-informed Shared Care Framework to support structured multidisciplinary follow-up in adult peritoneal dialysis care. The framework clarifies core assessment, monitoring, documentation and responsibility-sharing components among healthcare professionals while allowing…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43115069/",
-    "tags": [
-      "peritoneal-dialysis",
-      "patient-care-team",
-      "kidney-failure-chronic"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43114030",
-    "title": "Renal hemodynamic and excretory responses to systemic administration of interleukin-10 in anesthetized male mice",
-    "subtitle": "Physiological reports · 2026",
-    "summary": "In RA untreated group (n = 5), infusion of the largest IL-10 dose (0.15 ng/min/g bw; 45 min) resulted in significant (p < 0.05) decreases in MAP (94 ± 6-84 ± 7 mmHg), increases in RBF (7.6 ± 1.0-10.2 ± 1.7 mL/min/g) and in GFR (1.1 ± 0.2-1.4 ± 0.4 mL/min/g) without significant changes in urine flow…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43114030/",
-    "tags": [
-      "interleukin-10",
-      "glomerular-filtration-rate",
-      "renal-circulation",
-      "kidney"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43113159",
-    "title": "Training and Confidence in Women's Health and Obstetric Nephrology: A National Survey of Australian Nephrology Trainees and Nephrologists",
-    "subtitle": "Nephrology (Carlton, Vic.) · 2026",
-    "summary": "This first national survey exposes concerning and previously under-recognised deficiencies in obstetric nephrology and women's health training among Australian nephrology trainees and consultants. Addressing these gaps through targeted educational strategies and the integration of women's and obstetric health into…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43113159/",
-    "tags": [
-      "nephrology",
-      "nephrologists",
-      "women-s-health",
-      "obstetrics"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43113126",
-    "title": "Genome-wide association study of chronic kidney disease in stroke survivors with type 2 diabetes",
-    "subtitle": "Renal failure · 2026",
-    "summary": "Because a reduced eGFR in this population is not specific to diabetes, the phenotype is designated CKD rather than diabetic kidney disease (DKD). In an exploratory analysis, each SD increment in the PRS was associated with higher risk of post-stroke disability (mRS 3-6) at 1 year (adjusted OR 1.09, 95% CI…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43113126/",
-    "tags": [
-      "diabetes-mellitus-type-2",
-      "renal-insufficiency-chronic",
-      "stroke"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43108888",
-    "title": "Polysaccharides With Hypoglycemic Activity From Ginger (Zingiber officinale Roscoe) and Their Renoprotective Effects Against Diabetic Nephropathy",
-    "subtitle": "Molecular nutrition & food research · 2026",
-    "summary": "In vivo analysis showed that GP could reduce the blood glucose levels, downregulate the expression of inflammatory factors (IL-6, IL-1β, and TNF-α), and reduce blood urea nitrogen and serum creatinine in DN mice. Furthermore, GP could improve the insulin pathway of DN mice by regulating intestinal flora, enhancing…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43108888/",
-    "tags": [
-      "diabetic-nephropathies",
-      "zingiber-officinale",
-      "polysaccharides",
-      "hypoglycemic-agents"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43108337",
-    "title": "Development and External Validation of a Clinical Risk Score for Amikacin-Associated Acute Kidney Injury: A Multivariable Model With Decision Curve Analysis",
-    "subtitle": "Pharmacotherapy · 2026",
-    "summary": "A clinical risk score integrating amikacin exposure and patient-specific vulnerability may provide greater clinical decision-making utility than trough-based monitoring alone. This approach may complement conventional therapeutic drug monitoring strategies and facilitate the safer, individualized use of amikacin in…",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43108337/",
-    "tags": [
-      "amikacin",
-      "acute-kidney-injury",
-      "anti-bacterial-agents",
-      "decision-support-techniques"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43107528",
-    "title": "Impact of Drainage on Surgical Outcomes in Kidney Transplantation",
-    "subtitle": "Clinical transplantation · 2026",
-    "summary": "In this large multicenter cohort, surgical drainage was not associated with reoperation in any analysis. Associations with fewer early complications and lymphocele were not robust to adjustment for center or to missing outcome data and should be considered hypothesis-generating.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43107528/",
-    "tags": [
-      "kidney-transplantation",
-      "drainage",
-      "postoperative-complications",
-      "reoperation"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43107525",
-    "title": "Pretransplant Mental Disorders and Clinical Outcomes After Lung Transplantation: A Propensity-Matched Multicenter Cohort Study",
-    "subtitle": "Clinical transplantation · 2026",
-    "summary": "Documented pretransplant mental disorders were associated with modestly higher recorded hospitalization and AKI. No clear mortality or graft-outcome differences were detected, although estimates did not establish equivalence.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43107525/",
-    "tags": [
-      "lung-transplantation",
-      "propensity-score",
-      "mental-disorders",
-      "graft-rejection"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false

@@ -984,6 +984,21 @@
     "pinned": false
   },
   {
+    "id": "pmid-43264111",
+    "title": "Glomerular CD68 as a quantitative marker of antibody-mediated injury in kidney transplant biopsies",
+    "subtitle": "Frontiers in immunology · 2026",
+    "summary": "GMI is associated with AMR and mixed rejection and may possibly serve as a complementary pathological marker to routine kidney allograft histopathological assessment. Although glomerulusspecific the GMI reflects broader immune-mediated injury within the transplanted kidney by correlating with not only Banff glomerular…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264111/",
+    "tags": [
+      "kidney-transplantation",
+      "graft-rejection",
+      "kidney-glomerulus",
+      "antigens-cd"
+    ],
+    "date": "2026-12-17T00:00:00.000Z",
+    "pinned": false
+  },
+  {
     "id": "pmid-43239466",
     "title": "Serum Phosphorus Under Modification in Dialysate Bicarbonate Concentration in Hemodialysis Patients: A Preliminary Study",
     "subtitle": "Toxins · 2026",
@@ -4328,21 +4343,6 @@
     "tags": [
       "renal-insufficiency-chronic",
       "general-practice"
-    ],
-    "date": "2026-12-01T00:00:00.000Z",
-    "pinned": false
-  },
-  {
-    "id": "pmid-43130414",
-    "title": "Metabolic Health Phenotypes and Kidney Outcomes in the All of Us Cohort",
-    "subtitle": "European journal of clinical investigation · 2026",
-    "summary": "Metabolic unhealthiness was associated with faster kidney function decline and a higher risk of incident CKD.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43130414/",
-    "tags": [
-      "glomerular-filtration-rate",
-      "renal-insufficiency-chronic",
-      "obesity",
-      "overweight"
     ],
     "date": "2026-12-01T00:00:00.000Z",
     "pinned": false
